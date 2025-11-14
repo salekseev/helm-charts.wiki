@@ -1,6 +1,6 @@
 # Post-Migration Enhancements
 
-**Navigation**: [Overview](SpiceDB-Migration-Operator-to-Helm-Index) | [Prerequisites](SpiceDB-Migration-Operator-to-Helm-Prerequisites) | [Migration Steps](SpiceDB-Migration-Operator-to-Helm-Step-by-Step) | [Configuration](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion) | **Post-Migration** | [Troubleshooting](Troubleshooting-Index)
+**Navigation**: [Overview](SpiceDB-Migration-Operator-to-Helm-Index) | [Prerequisites](SpiceDB-Migration-Operator-to-Helm-Prerequisites) | [Migration Steps](SpiceDB-Migration-Operator-to-Helm-Step-by-Step) | [Configuration](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion) | **Post-Migration** | [Troubleshooting](SpiceDB-Migration-Operator-to-Helm-Troubleshooting)
 
 This guide covers enhancements and features you can add after migrating to Helm. These are features that the operator didn't provide.
 
@@ -337,6 +337,6 @@ curl -s http://localhost:9090/api/v1/targets | jq '.data.activeTargets[] | selec
 
 If you encounter issues:
 
-- **[Review Troubleshooting](Troubleshooting-Index)** - Common post-migration issues
+- **[Review Troubleshooting](SpiceDB-Migration-Operator-to-Helm-Troubleshooting)** - Common post-migration issues
 
-**Navigation**: [Overview](SpiceDB-Migration-Operator-to-Helm-Index) | [Prerequisites](SpiceDB-Migration-Operator-to-Helm-Prerequisites) | [Migration Steps](SpiceDB-Migration-Operator-to-Helm-Step-by-Step) | [Configuration](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion) | **Post-Migration** | [Troubleshooting](Troubleshooting-Index)
+**Navigation**: [Overview](SpiceDB-Migration-Operator-to-Helm-Index) | [Prerequisites](SpiceDB-Migration-Operator-to-Helm-Prerequisites) | [Migration Steps](SpiceDB-Migration-Operator-to-Helm-Step-by-Step) | [Configuration](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion) | **Post-Migration** | [Troubleshooting](SpiceDB-Migration-Operator-to-Helm-Troubleshooting)

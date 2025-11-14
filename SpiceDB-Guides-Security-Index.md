@@ -182,5 +182,5 @@ SpiceDB and this Helm chart provide multiple layers of security:
 - [CIS Kubernetes Benchmark](https://www.cisecurity.org/benchmark/kubernetes)
 - [OWASP Kubernetes Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Kubernetes_Security_Cheat_Sheet.html)
 - [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)
-- [Production Guide](Guides-Production-Guide)
-- [Troubleshooting](Guides-Troubleshooting)
+- [Production Guide](SpiceDB-Guides-Production-Index)
+- [Troubleshooting](SpiceDB-Guides-Troubleshooting-Index)

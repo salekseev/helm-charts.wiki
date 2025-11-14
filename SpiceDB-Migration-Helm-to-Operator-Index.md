@@ -10,7 +10,7 @@ deployment from the Helm chart to the SpiceDB Operator.
 - **[Configuration Conversion](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion)** - Helm values to
   Operator spec mapping
 - **[Post-Migration Validation](SpiceDB-Migration-Operator-to-Helm-Post-Migration)** - Verification and testing
-- **[Troubleshooting](Troubleshooting-Index)** - Common issues and solutions
+- **[Troubleshooting](SpiceDB-Migration-Helm-to-Operator-Troubleshooting)** - Common issues and solutions
 
 ## Why Migrate?
 

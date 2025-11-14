@@ -9,7 +9,7 @@ Before you begin, ensure you have:
 - Kubernetes cluster (1.19+) - local (kind, minikube, k3d) or cloud
 - `kubectl` configured to access your cluster
 - `helm` CLI (3.12+) installed
-- *(Optional)* `zed` CLI for interacting with SpiceDB - [Installation guide](https://github.com/authzed/zed#installation)
+- *(Optional)* `zed` CLI for interacting with SpiceDB - [Installation guide](https://github.com/authzed/zed?tab=readme-ov-file#installing-the-binary)
 
 ### Quick Environment Check
 
@@ -97,7 +97,7 @@ helm install spicedb charts/spicedb \
   --set config.existingSecret=spicedb-secrets
 ```
 
-**Note:** Requires a PostgreSQL instance. See [PRODUCTION_GUIDE](PRODUCTION_GUIDE) for database setup.
+**Note:** Requires a PostgreSQL instance. See [Production Guide](SpiceDB-Guides-Production-Index) for database setup.
 
 ---
 
@@ -279,7 +279,7 @@ helm install spicedb charts/spicedb \
   --set replicaCount=3
 ```
 
-See [Examples-Production-Postgres](Examples-Production-Postgres) for complete configuration.
+See [examples/production-postgres.yaml](https://github.com/salekseev/helm-charts/blob/master/charts/spicedb/examples/production-postgres.yaml) for complete configuration.
 
 ### High Availability Setup
 
@@ -310,7 +310,7 @@ monitoring:
 
 Secure all endpoints with TLS using cert-manager:
 
-See [Examples-Cert-Manager-Integration](Examples-Cert-Manager-Integration)
+See [examples/cert-manager-integration.yaml](https://github.com/salekseev/helm-charts/blob/master/charts/spicedb/examples/cert-manager-integration.yaml)
 
 ### Learn More
 

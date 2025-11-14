@@ -128,9 +128,9 @@ After successful deployment:
 
 ## Additional Resources
 
-- [TROUBLESHOOTING.md](Guides-Troubleshooting) - Common issues and solutions
-- [UPGRADE_GUIDE.md](Guides-Upgrade-Guide) - Upgrade procedures
-- [SECURITY.md](Guides-Security) - Security best practices
+- [Troubleshooting Guide](SpiceDB-Guides-Troubleshooting-Index) - Common issues and solutions
+- [Upgrade Guide](SpiceDB-Guides-Upgrading) - Upgrade procedures
+- [Security Guide](SpiceDB-Guides-Security-Index) - Security best practices
 
 ## Support
 

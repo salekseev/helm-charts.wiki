@@ -451,7 +451,7 @@ kubectl logs -n spicedb -l app.kubernetes.io/name=spicedb | grep -i dispatch
 
 ## Complete Example
 
-For a complete production-ready CockroachDB configuration with full TLS, see examples/production-cockroachdb-tls.yaml.
+For a complete production-ready CockroachDB configuration with full TLS, see [examples/production-cockroachdb-tls.yaml](https://github.com/salekseev/helm-charts/blob/master/charts/spicedb/examples/production-cockroachdb-tls.yaml).
 
 **Features included in complete example**:
 

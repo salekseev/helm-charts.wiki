@@ -38,7 +38,7 @@ This migration guide is organized into focused sections:
 2. **[Step-by-Step Procedure](SpiceDB-Migration-Operator-to-Helm-Step-by-Step)** - Core migration steps (numbered)
 3. **[Configuration Conversion](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion)** - Operator spec → Helm values mapping
 4. **[Post-Migration](SpiceDB-Migration-Operator-to-Helm-Post-Migration)** - Enhancements and verification
-5. **[Troubleshooting](Troubleshooting-Index)** - Migration-specific issues
+5. **[Troubleshooting](SpiceDB-Migration-Operator-to-Helm-Troubleshooting)** - Migration-specific issues
 
 ## Quick Reference
 
@@ -149,7 +149,7 @@ Consider using Renovate or Dependabot to automate Helm updates.
 - [Helm Chart Documentation](Home)
 - [OPERATOR_COMPARISON.md](SpiceDB-Migration-Operator-Comparison) - Feature comparison
 - [MIGRATION_HELM_TO_OPERATOR.md](SpiceDB-Migration-Helm-to-Operator-Index) - Reverse migration
-- [PRODUCTION_GUIDE.md](Production-Guide) - Production deployment guide
+- [Production Guide](SpiceDB-Guides-Production-Index) - Production deployment guide
 - [SpiceDB Operator Docs](https://github.com/authzed/spicedb-operator/tree/main/docs)
 
 ## Support

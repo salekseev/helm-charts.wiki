@@ -64,14 +64,14 @@ kubectl wait --for=condition=Ready certificate --all
 - Supports multiple CAs (Let's Encrypt, private CA, etc.)
 - Handles certificate rotation seamlessly
 
-See [examples/cert-manager-integration.yaml](Examples-Cert-Manager-Integration) for complete configuration.
+See [examples/cert-manager-integration.yaml](https://github.com/salekseev/helm-charts/blob/master/charts/spicedb/examples/cert-manager-integration.yaml) for complete configuration.
 
 ### Option 2: Manual Certificates
 
 For environments without cert-manager, create certificates manually:
 
 ```bash
-# Generate certificates (see PRODUCTION_GUIDE.md for details)
+# Generate certificates (see Production Guide for details)
 openssl ...
 
 # Create Kubernetes secrets
@@ -359,4 +359,4 @@ kubectl delete secret spicedb-grpc-tls -n spicedb
 - [cert-manager Documentation](https://cert-manager.io/docs/)
 - [TLS Best Practices](https://github.com/ssllabs/research/wiki/SSL-and-TLS-Deployment-Best-Practices)
 - [SpiceDB TLS Configuration](https://authzed.com/docs/spicedb/configuration/tls)
-- [Production Guide](Guides-Production-Guide)
+- [Production Guide](SpiceDB-Guides-Production-Index)

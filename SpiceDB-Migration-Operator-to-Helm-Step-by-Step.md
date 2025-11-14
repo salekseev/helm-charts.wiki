@@ -1,6 +1,6 @@
 # Step-by-Step Migration Procedure
 
-**Navigation**: [Overview](SpiceDB-Migration-Operator-to-Helm-Index) | [Prerequisites](SpiceDB-Migration-Operator-to-Helm-Prerequisites) | **Migration Steps** | [Configuration](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion) | [Post-Migration](SpiceDB-Migration-Operator-to-Helm-Post-Migration) | [Troubleshooting](Troubleshooting-Index)
+**Navigation**: [Overview](SpiceDB-Migration-Operator-to-Helm-Index) | [Prerequisites](SpiceDB-Migration-Operator-to-Helm-Prerequisites) | **Migration Steps** | [Configuration](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion) | [Post-Migration](SpiceDB-Migration-Operator-to-Helm-Post-Migration) | [Troubleshooting](SpiceDB-Migration-Operator-to-Helm-Troubleshooting)
 
 This guide provides the core migration procedure from SpiceDB Operator to Helm chart.
 
@@ -336,6 +336,6 @@ kubectl get crd spicedbclusters.authzed.com
 After completing the migration:
 
 1. **[Add Post-Migration Enhancements](SpiceDB-Migration-Operator-to-Helm-Post-Migration)** - Add NetworkPolicy, Ingress, ServiceMonitor
-2. **[Review Troubleshooting](Troubleshooting-Index)** - If you encounter any issues
+2. **[Review Troubleshooting](SpiceDB-Migration-Operator-to-Helm-Troubleshooting)** - If you encounter any issues
 
-**Navigation**: [Overview](SpiceDB-Migration-Operator-to-Helm-Index) | [Prerequisites](SpiceDB-Migration-Operator-to-Helm-Prerequisites) | **Migration Steps** | [Configuration](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion) | [Post-Migration](SpiceDB-Migration-Operator-to-Helm-Post-Migration) | [Troubleshooting](Troubleshooting-Index)
+**Navigation**: [Overview](SpiceDB-Migration-Operator-to-Helm-Index) | [Prerequisites](SpiceDB-Migration-Operator-to-Helm-Prerequisites) | **Migration Steps** | [Configuration](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion) | [Post-Migration](SpiceDB-Migration-Operator-to-Helm-Post-Migration) | [Troubleshooting](SpiceDB-Migration-Operator-to-Helm-Troubleshooting)

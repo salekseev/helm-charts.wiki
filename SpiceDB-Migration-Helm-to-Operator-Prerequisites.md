@@ -10,7 +10,7 @@ the migration from Helm to SpiceDB Operator.
 - [Step-by-Step Migration](SpiceDB-Migration-Operator-to-Helm-Step-by-Step)
 - [Configuration Conversion](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion)
 - [Post-Migration Validation](SpiceDB-Migration-Operator-to-Helm-Post-Migration)
-- [Troubleshooting](Troubleshooting-Index)
+- [Troubleshooting](SpiceDB-Migration-Helm-to-Operator-Troubleshooting)
 
 ## Required Prerequisites
 

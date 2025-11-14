@@ -413,7 +413,7 @@ Enabling TLS requires careful coordination to avoid downtime.
 
 ```bash
 # Step 1: Generate/obtain TLS certificates
-# See PRODUCTION_GUIDE.md for certificate generation
+# See Production Guide for certificate generation
 
 # Step 2: Create TLS secrets
 kubectl create secret tls spicedb-grpc-tls --cert=grpc.crt --key=grpc.key
@@ -763,5 +763,5 @@ kubectl logs -n spicedb -l app.kubernetes.io/name=spicedb -f
 - [SpiceDB Releases](https://github.com/authzed/spicedb/releases)
 - [SpiceDB Documentation](https://authzed.com/docs)
 - [Helm Upgrade Documentation](https://helm.sh/docs/helm/helm_upgrade/)
-- [Troubleshooting](Troubleshooting)
-- [Production-Guide](Production-Guide)
+- [Troubleshooting](SpiceDB-Guides-Troubleshooting-Index)
+- [Production Guide](SpiceDB-Guides-Production-Index)

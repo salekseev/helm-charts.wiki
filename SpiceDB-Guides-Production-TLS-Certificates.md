@@ -169,7 +169,7 @@ kubectl get secret spicedb-grpc-tls spicedb-http-tls \
 
 #### Certificate Configuration Example
 
-Here's what the certificate manifests look like (see `examples/cert-manager-integration.yaml` for complete configuration):
+Here's what the certificate manifests look like (see [examples/cert-manager-integration.yaml](https://github.com/salekseev/helm-charts/blob/master/charts/spicedb/examples/cert-manager-integration.yaml) for complete configuration):
 
 ```yaml
 # gRPC Certificate
@@ -201,7 +201,7 @@ spec:
   renewBefore: 720h  # Renew 30 days before expiry
 ```
 
-See examples/cert-manager-integration.yaml for detailed certificate configuration including HTTP, dispatch, and datastore certificates.
+See [examples/cert-manager-integration.yaml](https://github.com/salekseev/helm-charts/blob/master/charts/spicedb/examples/cert-manager-integration.yaml) for detailed certificate configuration including HTTP, dispatch, and datastore certificates.
 
 ## Manual Certificate Creation
 

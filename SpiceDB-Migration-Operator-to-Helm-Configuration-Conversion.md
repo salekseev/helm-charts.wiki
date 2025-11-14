@@ -1,6 +1,6 @@
 # Configuration Conversion: Operator to Helm
 
-**Navigation**: [Overview](SpiceDB-Migration-Operator-to-Helm-Index) | [Prerequisites](SpiceDB-Migration-Operator-to-Helm-Prerequisites) | [Migration Steps](SpiceDB-Migration-Operator-to-Helm-Step-by-Step) | **Configuration** | [Post-Migration](SpiceDB-Migration-Operator-to-Helm-Post-Migration) | [Troubleshooting](Troubleshooting-Index)
+**Navigation**: [Overview](SpiceDB-Migration-Operator-to-Helm-Index) | [Prerequisites](SpiceDB-Migration-Operator-to-Helm-Prerequisites) | [Migration Steps](SpiceDB-Migration-Operator-to-Helm-Step-by-Step) | **Configuration** | [Post-Migration](SpiceDB-Migration-Operator-to-Helm-Post-Migration) | [Troubleshooting](SpiceDB-Migration-Operator-to-Helm-Troubleshooting)
 
 This guide provides comprehensive mapping for converting SpiceDBCluster specifications to Helm values.yaml.
 
@@ -290,4 +290,4 @@ helm install spicedb charts/spicedb -f values.yaml --dry-run
 1. **[Start Migration](SpiceDB-Migration-Operator-to-Helm-Step-by-Step)** - Use your converted configuration to migrate
 2. **[Add Enhancements](SpiceDB-Migration-Operator-to-Helm-Post-Migration)** - Configure new Helm-only features
 
-**Navigation**: [Overview](SpiceDB-Migration-Operator-to-Helm-Index) | [Prerequisites](SpiceDB-Migration-Operator-to-Helm-Prerequisites) | [Migration Steps](SpiceDB-Migration-Operator-to-Helm-Step-by-Step) | **Configuration** | [Post-Migration](SpiceDB-Migration-Operator-to-Helm-Post-Migration) | [Troubleshooting](Troubleshooting-Index)
+**Navigation**: [Overview](SpiceDB-Migration-Operator-to-Helm-Index) | [Prerequisites](SpiceDB-Migration-Operator-to-Helm-Prerequisites) | [Migration Steps](SpiceDB-Migration-Operator-to-Helm-Step-by-Step) | **Configuration** | [Post-Migration](SpiceDB-Migration-Operator-to-Helm-Post-Migration) | [Troubleshooting](SpiceDB-Migration-Operator-to-Helm-Troubleshooting)

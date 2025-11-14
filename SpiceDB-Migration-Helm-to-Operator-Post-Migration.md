@@ -10,7 +10,7 @@ migration from Helm to SpiceDB Operator.
 - [Step-by-Step Migration](SpiceDB-Migration-Operator-to-Helm-Step-by-Step)
 - [Configuration Conversion](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion)
 - **Post-Migration Validation** (this page)
-- [Troubleshooting](Troubleshooting-Index)
+- [Troubleshooting](SpiceDB-Migration-Helm-to-Operator-Troubleshooting)
 
 ## Validation Overview
 
@@ -321,7 +321,7 @@ Use this checklist to track validation progress:
 
 ### What if some validation checks fail?
 
-Review the [Troubleshooting](Troubleshooting-Index) guide for specific issues.
+Review the [Troubleshooting](SpiceDB-Migration-Helm-to-Operator-Troubleshooting) guide for specific issues.
 Common problems and solutions are documented there.
 
 ### How long should I monitor after migration?
@@ -351,11 +351,11 @@ After successful validation:
 1. Monitor the deployment for 24-48 hours
 2. Update runbooks and documentation
 3. Train team on operator management
-4. Review [Troubleshooting](Troubleshooting-Index) for future reference
+4. Review [Troubleshooting](SpiceDB-Migration-Helm-to-Operator-Troubleshooting) for future reference
 5. Consider enabling additional operator features like auto-updates
 
 ## Additional Resources
 
 - [SpiceDB Operator Documentation](https://github.com/authzed/spicedb-operator/tree/main/docs)
-- [Troubleshooting Guide](Troubleshooting-Index)
+- [Troubleshooting Guide](SpiceDB-Migration-Helm-to-Operator-Troubleshooting)
 - [Configuration Reference](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion)

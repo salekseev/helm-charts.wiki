@@ -84,7 +84,7 @@ This guide helps you choose between deploying SpiceDB using the **Helm chart** o
 | Update Channels | **No** | **Yes (spec.channel)** | Operator-only feature |
 | Automatic Updates | **No** | **Yes (channel: stable)** | Operator-only feature |
 | Suggested Updates | **No** | **Yes (channel: manual)** | Operator-only feature |
-| Safe Upgrade Paths | Manual (UPGRADE_GUIDE.md) | Automatic (validated) | Operator prevents unsafe upgrades |
+| Safe Upgrade Paths | Manual ([Upgrading Guide](SpiceDB-Guides-Upgrading)) | Automatic (validated) | Operator prevents unsafe upgrades |
 | **Status & Health** | | | |
 | Readiness Probes | Yes (automatic) | Yes (automatic) | Both configure probes |
 | Liveness Probes | Yes (automatic) | Yes (automatic) | Both configure probes |
@@ -102,11 +102,11 @@ This guide helps you choose between deploying SpiceDB using the **Helm chart** o
 | OPA Policies | **Yes (Conftest)** | N/A | Helm-only |
 | CI/CD Integration | **Yes (GitHub Actions)** | Via operator testing | Helm has CI |
 | **Documentation** | | | |
-| Quick Start Guide | Yes (QUICKSTART.md) | Operator docs | Both documented |
-| Production Guide | Yes (PRODUCTION_GUIDE.md) | Operator docs | Helm has detailed guides |
-| Security Guide | Yes (SECURITY.md) | Operator docs | Helm has comprehensive guide |
-| Troubleshooting Guide | Yes (TROUBLESHOOTING.md) | Operator docs | Helm has detailed guide |
-| Upgrade Guide | Yes (UPGRADE_GUIDE.md) | Automatic (via operator) | Helm requires manual process |
+| Quick Start Guide | Yes ([Quickstart](SpiceDB-Quickstart)) | Operator docs | Both documented |
+| Production Guide | Yes ([Production Guide](SpiceDB-Guides-Production-Index)) | Operator docs | Helm has detailed guides |
+| Security Guide | Yes ([Security Index](SpiceDB-Guides-Security-Index)) | Operator docs | Helm has comprehensive guide |
+| Troubleshooting Guide | Yes ([Troubleshooting Index](SpiceDB-Guides-Troubleshooting-Index)) | Operator docs | Helm has detailed guide |
+| Upgrade Guide | Yes ([Upgrading Guide](SpiceDB-Guides-Upgrading)) | Automatic (via operator) | Helm requires manual process |
 | Examples | Yes (examples/, values-examples/) | Operator examples | Helm has many examples |
 
 ## Helm Chart Strengths
@@ -678,7 +678,7 @@ Both migration paths are supported:
 ### Helm Chart
 
 - **Repository**: <https://github.com/salekseev/helm-charts>
-- **Documentation**: [README.md](Home), [PRODUCTION_GUIDE.md](Production-Guide)
+- **Documentation**: [README.md](Home), [Production Guide](SpiceDB-Guides-Production-Index)
 - **Installation**: `helm install spicedb charts/spicedb`
 
 ### SpiceDB

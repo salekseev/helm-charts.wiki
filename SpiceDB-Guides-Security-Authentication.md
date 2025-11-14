@@ -151,7 +151,7 @@ spec:
       key: spicedb/database
 ```
 
-See [examples/postgres-external-secrets.yaml](Examples-Postgres-External-Secrets) for complete configuration.
+See [examples/postgres-external-secrets.yaml](https://github.com/salekseev/helm-charts/blob/master/charts/spicedb/examples/postgres-external-secrets.yaml) for complete configuration.
 
 #### Benefits of External Secrets Operator
 

@@ -165,7 +165,7 @@ kubectl get externalsecret spicedb-database -n spicedb
 kubectl get secret spicedb-database -n spicedb
 ```
 
-See examples/postgres-external-secrets.yaml for complete configuration.
+See [examples/postgres-external-secrets.yaml](https://github.com/salekseev/helm-charts/blob/master/charts/spicedb/examples/postgres-external-secrets.yaml) for complete configuration.
 
 ## Step 4: Enable TLS
 
@@ -448,7 +448,7 @@ curl http://localhost:8443/metrics
 
 ## Complete Example
 
-For a complete production-ready PostgreSQL configuration with all features enabled, see examples/production-postgres.yaml.
+For a complete production-ready PostgreSQL configuration with all features enabled, see [examples/production-postgres.yaml](https://github.com/salekseev/helm-charts/blob/master/charts/spicedb/examples/production-postgres.yaml).
 
 **Features included in complete example**:
 

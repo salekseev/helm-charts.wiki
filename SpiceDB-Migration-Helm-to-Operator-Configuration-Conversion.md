@@ -10,7 +10,7 @@ configuration to SpiceDB Operator configuration.
 - [Step-by-Step Migration](SpiceDB-Migration-Operator-to-Helm-Step-by-Step)
 - **Configuration Conversion** (this page)
 - [Post-Migration Validation](SpiceDB-Migration-Operator-to-Helm-Post-Migration)
-- [Troubleshooting](Troubleshooting-Index)
+- [Troubleshooting](SpiceDB-Migration-Helm-to-Operator-Troubleshooting)
 
 ## Basic Configuration Mapping
 

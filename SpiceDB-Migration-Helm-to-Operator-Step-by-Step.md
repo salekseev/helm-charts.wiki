@@ -10,7 +10,7 @@ Operator.
 - **Step-by-Step Migration** (this page)
 - [Configuration Conversion](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion)
 - [Post-Migration Validation](SpiceDB-Migration-Operator-to-Helm-Post-Migration)
-- [Troubleshooting](Troubleshooting-Index)
+- [Troubleshooting](SpiceDB-Migration-Helm-to-Operator-Troubleshooting)
 
 ## Before You Begin
 
