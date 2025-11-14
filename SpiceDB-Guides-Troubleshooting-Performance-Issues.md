@@ -1,6 +1,6 @@
 # Performance Issues
 
-[← Back to Troubleshooting Index](Guides-Troubleshooting-Index)
+[← Back to Troubleshooting Index](SpiceDB-Guides-Troubleshooting-Index)
 
 This guide covers resource exhaustion and performance problems in SpiceDB deployments.
 
@@ -178,5 +178,5 @@ kubectl get hpa spicedb --watch
 
 ## See Also
 
-- [Pod Scheduling Problems](Guides-Troubleshooting-Pod-Scheduling) - For HPA and resource constraint issues
-- [Diagnostic Commands](Guides-Troubleshooting-Diagnostic-Commands) - For performance monitoring tools
+- [Pod Scheduling Problems](SpiceDB-Guides-Troubleshooting-Pod-Scheduling) - For HPA and resource constraint issues
+- [Diagnostic Commands](SpiceDB-Guides-Troubleshooting-Diagnostic-Commands) - For performance monitoring tools

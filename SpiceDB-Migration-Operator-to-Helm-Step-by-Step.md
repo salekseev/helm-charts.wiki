@@ -1,12 +1,12 @@
 # Step-by-Step Migration Procedure
 
-**Navigation**: [Overview](Migration-Operator-to-Helm-Index) | [Prerequisites](Migration-Operator-to-Helm-Prerequisites) | **Migration Steps** | [Configuration](Migration-Operator-to-Helm-Configuration-Conversion) | [Post-Migration](Migration-Operator-to-Helm-Post-Migration) | [Troubleshooting](Troubleshooting-Index)
+**Navigation**: [Overview](SpiceDB-Migration-Operator-to-Helm-Index) | [Prerequisites](SpiceDB-Migration-Operator-to-Helm-Prerequisites) | **Migration Steps** | [Configuration](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion) | [Post-Migration](SpiceDB-Migration-Operator-to-Helm-Post-Migration) | [Troubleshooting](Troubleshooting-Index)
 
 This guide provides the core migration procedure from SpiceDB Operator to Helm chart.
 
 ## Before You Begin
 
-Ensure you've completed the [Prerequisites](Migration-Operator-to-Helm-Prerequisites) checklist:
+Ensure you've completed the [Prerequisites](SpiceDB-Migration-Operator-to-Helm-Prerequisites) checklist:
 
 - Database backup created
 - Current configuration documented
@@ -16,7 +16,7 @@ Ensure you've completed the [Prerequisites](Migration-Operator-to-Helm-Prerequis
 
 ### Step 1: Create Helm values.yaml
 
-Convert your SpiceDBCluster configuration to Helm values. Use the [Configuration Conversion](Migration-Operator-to-Helm-Configuration-Conversion) guide as reference.
+Convert your SpiceDBCluster configuration to Helm values. Use the [Configuration Conversion](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion) guide as reference.
 
 **Example values.yaml (basic PostgreSQL):**
 
@@ -107,7 +107,7 @@ resources:
     memory: 4Gi
 ```
 
-See [Configuration Conversion](Migration-Operator-to-Helm-Configuration-Conversion) for complete mapping.
+See [Configuration Conversion](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion) for complete mapping.
 
 ### Step 2: Create Required Secrets
 
@@ -335,7 +335,7 @@ kubectl get crd spicedbclusters.authzed.com
 
 After completing the migration:
 
-1. **[Add Post-Migration Enhancements](Migration-Operator-to-Helm-Post-Migration)** - Add NetworkPolicy, Ingress, ServiceMonitor
+1. **[Add Post-Migration Enhancements](SpiceDB-Migration-Operator-to-Helm-Post-Migration)** - Add NetworkPolicy, Ingress, ServiceMonitor
 2. **[Review Troubleshooting](Troubleshooting-Index)** - If you encounter any issues
 
-**Navigation**: [Overview](Migration-Operator-to-Helm-Index) | [Prerequisites](Migration-Operator-to-Helm-Prerequisites) | **Migration Steps** | [Configuration](Migration-Operator-to-Helm-Configuration-Conversion) | [Post-Migration](Migration-Operator-to-Helm-Post-Migration) | [Troubleshooting](Troubleshooting-Index)
+**Navigation**: [Overview](SpiceDB-Migration-Operator-to-Helm-Index) | [Prerequisites](SpiceDB-Migration-Operator-to-Helm-Prerequisites) | **Migration Steps** | [Configuration](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion) | [Post-Migration](SpiceDB-Migration-Operator-to-Helm-Post-Migration) | [Troubleshooting](Troubleshooting-Index)

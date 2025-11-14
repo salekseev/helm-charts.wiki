@@ -5,11 +5,11 @@ the migration from Helm to SpiceDB Operator.
 
 ## Navigation
 
-- [Overview](Migration-Operator-to-Helm-Index)
+- [Overview](SpiceDB-Migration-Operator-to-Helm-Index)
 - **Prerequisites** (this page)
-- [Step-by-Step Migration](Migration-Operator-to-Helm-Step-by-Step)
-- [Configuration Conversion](Migration-Operator-to-Helm-Configuration-Conversion)
-- [Post-Migration Validation](Migration-Operator-to-Helm-Post-Migration)
+- [Step-by-Step Migration](SpiceDB-Migration-Operator-to-Helm-Step-by-Step)
+- [Configuration Conversion](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion)
+- [Post-Migration Validation](SpiceDB-Migration-Operator-to-Helm-Post-Migration)
 - [Troubleshooting](Troubleshooting-Index)
 
 ## Required Prerequisites
@@ -259,4 +259,4 @@ Before proceeding to migration, verify:
 ## Next Steps
 
 Once all prerequisites are met, proceed to
-[Step-by-Step Migration](Migration-Operator-to-Helm-Step-by-Step).
+[Step-by-Step Migration](SpiceDB-Migration-Operator-to-Helm-Step-by-Step).

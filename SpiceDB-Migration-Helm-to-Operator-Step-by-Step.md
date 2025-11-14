@@ -5,16 +5,16 @@ Operator.
 
 ## Navigation
 
-- [Overview](Migration-Operator-to-Helm-Index)
-- [Prerequisites](Migration-Operator-to-Helm-Prerequisites)
+- [Overview](SpiceDB-Migration-Operator-to-Helm-Index)
+- [Prerequisites](SpiceDB-Migration-Operator-to-Helm-Prerequisites)
 - **Step-by-Step Migration** (this page)
-- [Configuration Conversion](Migration-Operator-to-Helm-Configuration-Conversion)
-- [Post-Migration Validation](Migration-Operator-to-Helm-Post-Migration)
+- [Configuration Conversion](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion)
+- [Post-Migration Validation](SpiceDB-Migration-Operator-to-Helm-Post-Migration)
 - [Troubleshooting](Troubleshooting-Index)
 
 ## Before You Begin
 
-Ensure you have completed all steps in [Prerequisites](Migration-Operator-to-Helm-Prerequisites).
+Ensure you have completed all steps in [Prerequisites](SpiceDB-Migration-Operator-to-Helm-Prerequisites).
 
 **Estimated Time**: 10-15 minutes
 **Estimated Downtime**: 2-5 minutes
@@ -156,7 +156,7 @@ spec:
       memory: 4Gi
 ```
 
-See [Configuration Conversion](Migration-Operator-to-Helm-Configuration-Conversion) for complete
+See [Configuration Conversion](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion) for complete
 mapping reference.
 
 ## Step 4: Apply SpiceDBCluster (Pre-validation)
@@ -445,7 +445,7 @@ kubectl apply -f spicedb-servicemonitor.yaml
 ## Step 11: Post-Migration Verification
 
 Complete the verification steps in
-[Post-Migration Validation](Migration-Operator-to-Helm-Post-Migration).
+[Post-Migration Validation](SpiceDB-Migration-Operator-to-Helm-Post-Migration).
 
 ## Rollback Procedure
 
@@ -513,4 +513,4 @@ kubectl apply -f ingress-backup.yaml
 ## Next Steps
 
 After completing migration, proceed to
-[Post-Migration Validation](Migration-Operator-to-Helm-Post-Migration) for complete verification.
+[Post-Migration Validation](SpiceDB-Migration-Operator-to-Helm-Post-Migration) for complete verification.

@@ -649,7 +649,7 @@ helm get values spicedb
 - [Helm Values Documentation](https://helm.sh/docs/chart_template_guide/values_files/)
 - [SpiceDB Documentation](https://authzed.com/docs)
 - [Chart README](Home)
-- [Production Guide](Guides-Production-Index)
+- [Production Guide](SpiceDB-Guides-Production-Index)
 - [Values Presets README](Configuration-Values-Presets-README)
 
 ---

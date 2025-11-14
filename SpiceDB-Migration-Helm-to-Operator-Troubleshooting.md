@@ -5,11 +5,11 @@ from Helm to SpiceDB Operator.
 
 ## Navigation
 
-- [Overview](Migration-Operator-to-Helm-Index)
-- [Prerequisites](Migration-Operator-to-Helm-Prerequisites)
-- [Step-by-Step Migration](Migration-Operator-to-Helm-Step-by-Step)
-- [Configuration Conversion](Migration-Operator-to-Helm-Configuration-Conversion)
-- [Post-Migration Validation](Migration-Operator-to-Helm-Post-Migration)
+- [Overview](SpiceDB-Migration-Operator-to-Helm-Index)
+- [Prerequisites](SpiceDB-Migration-Operator-to-Helm-Prerequisites)
+- [Step-by-Step Migration](SpiceDB-Migration-Operator-to-Helm-Step-by-Step)
+- [Configuration Conversion](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion)
+- [Post-Migration Validation](SpiceDB-Migration-Operator-to-Helm-Post-Migration)
 - **Troubleshooting** (this page)
 
 ## Issue: SpiceDBCluster stuck in "Pending" status
@@ -393,7 +393,7 @@ allows separate secrets.
 ### Can I migrate back to Helm later?
 
 **Yes** - The migration is reversible. See
-[MIGRATION_OPERATOR_TO_HELM.md](Migration-Operator-to-Helm-Index) for the
+[MIGRATION_OPERATOR_TO_HELM.md](SpiceDB-Migration-Operator-to-Helm-Index) for the
 reverse migration guide.
 
 ### How do I disable automatic updates?
@@ -419,7 +419,7 @@ If you encounter issues not covered here:
 
 ## Additional Resources
 
-- [Step-by-Step Migration](Migration-Operator-to-Helm-Step-by-Step)
-- [Post-Migration Validation](Migration-Operator-to-Helm-Post-Migration)
-- [Configuration Conversion](Migration-Operator-to-Helm-Configuration-Conversion)
+- [Step-by-Step Migration](SpiceDB-Migration-Operator-to-Helm-Step-by-Step)
+- [Post-Migration Validation](SpiceDB-Migration-Operator-to-Helm-Post-Migration)
+- [Configuration Conversion](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion)
 - [SpiceDB Operator Documentation](https://github.com/authzed/spicedb-operator/tree/main/docs)

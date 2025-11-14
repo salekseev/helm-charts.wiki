@@ -5,10 +5,10 @@ migration from Helm to SpiceDB Operator.
 
 ## Navigation
 
-- [Overview](Migration-Operator-to-Helm-Index)
-- [Prerequisites](Migration-Operator-to-Helm-Prerequisites)
-- [Step-by-Step Migration](Migration-Operator-to-Helm-Step-by-Step)
-- [Configuration Conversion](Migration-Operator-to-Helm-Configuration-Conversion)
+- [Overview](SpiceDB-Migration-Operator-to-Helm-Index)
+- [Prerequisites](SpiceDB-Migration-Operator-to-Helm-Prerequisites)
+- [Step-by-Step Migration](SpiceDB-Migration-Operator-to-Helm-Step-by-Step)
+- [Configuration Conversion](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion)
 - **Post-Migration Validation** (this page)
 - [Troubleshooting](Troubleshooting-Index)
 
@@ -332,7 +332,7 @@ normal traffic patterns.
 ### Can I rollback if issues are found later?
 
 Yes, but it becomes more difficult after time passes. See the Rollback Procedure
-in [Step-by-Step Migration](Migration-Operator-to-Helm-Step-by-Step).
+in [Step-by-Step Migration](SpiceDB-Migration-Operator-to-Helm-Step-by-Step).
 
 ### What metrics should I monitor ongoing?
 
@@ -358,4 +358,4 @@ After successful validation:
 
 - [SpiceDB Operator Documentation](https://github.com/authzed/spicedb-operator/tree/main/docs)
 - [Troubleshooting Guide](Troubleshooting-Index)
-- [Configuration Reference](Migration-Operator-to-Helm-Configuration-Conversion)
+- [Configuration Reference](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion)

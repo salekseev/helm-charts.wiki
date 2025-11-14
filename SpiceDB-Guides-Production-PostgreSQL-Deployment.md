@@ -2,7 +2,7 @@
 
 This guide provides step-by-step instructions for deploying SpiceDB with PostgreSQL in production.
 
-**Navigation:** [← TLS Certificates](Guides-Production-TLS-Certificates) | [Index](Guides-Production-Index) | [Next: High Availability →](Guides-Production-High-Availability)
+**Navigation:** [← TLS Certificates](SpiceDB-Guides-Production-TLS-Certificates) | [Index](SpiceDB-Guides-Production-Index) | [Next: High Availability →](SpiceDB-Guides-Production-High-Availability)
 
 ## Table of Contents
 
@@ -21,8 +21,8 @@ This guide provides step-by-step instructions for deploying SpiceDB with Postgre
 
 Before deploying SpiceDB with PostgreSQL, ensure you have:
 
-- Completed [Infrastructure Setup](Guides-Production-Infrastructure) for PostgreSQL provisioning
-- (Optional) Configured [TLS Certificates](Guides-Production-TLS-Certificates) for secure communications
+- Completed [Infrastructure Setup](SpiceDB-Guides-Production-Infrastructure) for PostgreSQL provisioning
+- (Optional) Configured [TLS Certificates](SpiceDB-Guides-Production-TLS-Certificates) for secure communications
 - PostgreSQL 13+ instance running and accessible from Kubernetes cluster
 - Database credentials with appropriate permissions
 
@@ -173,7 +173,7 @@ If using TLS for SpiceDB endpoints (recommended for production), ensure certific
 
 ### With cert-manager
 
-If you've configured cert-manager in the [TLS Certificates](Guides-Production-TLS-Certificates) guide:
+If you've configured cert-manager in the [TLS Certificates](SpiceDB-Guides-Production-TLS-Certificates) guide:
 
 ```bash
 # Verify certificates are ready
@@ -521,10 +521,10 @@ kubectl exec -n spicedb <pod-name> -- \
 
 After successful PostgreSQL deployment:
 
-1. **Configure High Availability**: Enable [High Availability](Guides-Production-High-Availability) features for production
+1. **Configure High Availability**: Enable [High Availability](SpiceDB-Guides-Production-High-Availability) features for production
 2. **Set Up Monitoring**: Configure Prometheus and Grafana dashboards
 3. **Configure Backups**: Set up automated PostgreSQL backups
 4. **Load Testing**: Perform load testing to validate performance
 5. **Security Review**: Review and harden security configuration
 
-**Navigation:** [← TLS Certificates](Guides-Production-TLS-Certificates) | [Index](Guides-Production-Index) | [Next: High Availability →](Guides-Production-High-Availability)
+**Navigation:** [← TLS Certificates](SpiceDB-Guides-Production-TLS-Certificates) | [Index](SpiceDB-Guides-Production-Index) | [Next: High Availability →](SpiceDB-Guides-Production-High-Availability)

@@ -1,6 +1,6 @@
 # Connection Issues
 
-[← Back to Troubleshooting Index](Guides-Troubleshooting-Index)
+[← Back to Troubleshooting Index](SpiceDB-Guides-Troubleshooting-Index)
 
 This guide covers network connectivity and service discovery problems in SpiceDB deployments.
 
@@ -151,6 +151,6 @@ kubectl get pods -l app.kubernetes.io/name=spicedb
 
 ## See Also
 
-- [TLS Errors](Guides-Troubleshooting-TLS-Errors) - For certificate-related connection issues
-- [Migration Failures](Guides-Troubleshooting-Migration-Failures) - For database connection problems
-- [Diagnostic Commands](Guides-Troubleshooting-Diagnostic-Commands) - For network debugging tools
+- [TLS Errors](SpiceDB-Guides-Troubleshooting-TLS-Errors) - For certificate-related connection issues
+- [Migration Failures](SpiceDB-Guides-Troubleshooting-Migration-Failures) - For database connection problems
+- [Diagnostic Commands](SpiceDB-Guides-Troubleshooting-Diagnostic-Commands) - For network debugging tools

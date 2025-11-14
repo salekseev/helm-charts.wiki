@@ -6,11 +6,11 @@ This guide covers security features, best practices, and compliance consideratio
 
 This security guide is organized into domain-specific sections:
 
-- **[TLS Configuration](Guides-Security-TLS-Configuration)** - Transport Layer Security setup, certificate management, and mTLS
-- **[Authentication](Guides-Security-Authentication)** - Preshared keys, RBAC, and secret management
-- **[Network Security](Guides-Security-Network-Security)** - NetworkPolicy, service mesh integration, and firewall configuration
-- **[Pod Security](Guides-Security-Pod-Security)** - Pod Security Standards, image security, and resource limits
-- **[Compliance](Guides-Security-Compliance)** - Regulatory compliance, audit logging, and encryption requirements
+- **[TLS Configuration](SpiceDB-Guides-Security-TLS-Configuration)** - Transport Layer Security setup, certificate management, and mTLS
+- **[Authentication](SpiceDB-Guides-Security-Authentication)** - Preshared keys, RBAC, and secret management
+- **[Network Security](SpiceDB-Guides-Security-Network-Security)** - NetworkPolicy, service mesh integration, and firewall configuration
+- **[Pod Security](SpiceDB-Guides-Security-Pod-Security)** - Pod Security Standards, image security, and resource limits
+- **[Compliance](SpiceDB-Guides-Security-Compliance)** - Regulatory compliance, audit logging, and encryption requirements
 
 ## Security Overview
 

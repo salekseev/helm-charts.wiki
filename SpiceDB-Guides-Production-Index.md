@@ -6,11 +6,11 @@ This guide provides comprehensive instructions for deploying SpiceDB in producti
 
 This production deployment guide is organized into focused sections covering all aspects of deploying and operating SpiceDB in production:
 
-- [Infrastructure Setup](Guides-Production-Infrastructure) - Database provisioning, network configuration, and storage setup
-- [TLS Certificates](Guides-Production-TLS-Certificates) - Certificate generation and management with cert-manager or manual methods
-- [PostgreSQL Deployment](Guides-Production-PostgreSQL-Deployment) - Step-by-step PostgreSQL-based deployment
-- [CockroachDB Deployment](Guides-Production-CockroachDB-Deployment) - Step-by-step CockroachDB-based deployment
-- [High Availability](Guides-Production-High-Availability) - HA configuration, scaling, and verification
+- [Infrastructure Setup](SpiceDB-Guides-Production-Infrastructure) - Database provisioning, network configuration, and storage setup
+- [TLS Certificates](SpiceDB-Guides-Production-TLS-Certificates) - Certificate generation and management with cert-manager or manual methods
+- [PostgreSQL Deployment](SpiceDB-Guides-Production-PostgreSQL-Deployment) - Step-by-step PostgreSQL-based deployment
+- [CockroachDB Deployment](SpiceDB-Guides-Production-CockroachDB-Deployment) - Step-by-step CockroachDB-based deployment
+- [High Availability](SpiceDB-Guides-Production-High-Availability) - HA configuration, scaling, and verification
 
 ## Quick Start
 
@@ -102,17 +102,17 @@ Choose the deployment path that matches your database choice:
 
 ### PostgreSQL Path
 
-1. Read [Infrastructure Setup](Guides-Production-Infrastructure) - Database provisioning section
-2. Read [TLS Certificates](Guides-Production-TLS-Certificates) - Generate certificates for SpiceDB
-3. Follow [PostgreSQL Deployment](Guides-Production-PostgreSQL-Deployment) - Complete deployment steps
-4. Configure [High Availability](Guides-Production-High-Availability) - Enable HA features
+1. Read [Infrastructure Setup](SpiceDB-Guides-Production-Infrastructure) - Database provisioning section
+2. Read [TLS Certificates](SpiceDB-Guides-Production-TLS-Certificates) - Generate certificates for SpiceDB
+3. Follow [PostgreSQL Deployment](SpiceDB-Guides-Production-PostgreSQL-Deployment) - Complete deployment steps
+4. Configure [High Availability](SpiceDB-Guides-Production-High-Availability) - Enable HA features
 
 ### CockroachDB Path
 
-1. Read [Infrastructure Setup](Guides-Production-Infrastructure) - CockroachDB provisioning section
-2. Read [TLS Certificates](Guides-Production-TLS-Certificates) - Generate certificates (required for CockroachDB)
-3. Follow [CockroachDB Deployment](Guides-Production-CockroachDB-Deployment) - Complete deployment steps
-4. Configure [High Availability](Guides-Production-High-Availability) - Enable HA features
+1. Read [Infrastructure Setup](SpiceDB-Guides-Production-Infrastructure) - CockroachDB provisioning section
+2. Read [TLS Certificates](SpiceDB-Guides-Production-TLS-Certificates) - Generate certificates (required for CockroachDB)
+3. Follow [CockroachDB Deployment](SpiceDB-Guides-Production-CockroachDB-Deployment) - Complete deployment steps
+4. Configure [High Availability](SpiceDB-Guides-Production-High-Availability) - Enable HA features
 
 ## Post-Deployment
 

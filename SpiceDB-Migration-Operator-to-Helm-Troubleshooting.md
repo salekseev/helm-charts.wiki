@@ -1,6 +1,6 @@
 # Migration Troubleshooting
 
-**Navigation**: [Overview](Migration-Operator-to-Helm-Index) | [Prerequisites](Migration-Operator-to-Helm-Prerequisites) | [Migration Steps](Migration-Operator-to-Helm-Step-by-Step) | [Configuration](Migration-Operator-to-Helm-Configuration-Conversion) | [Post-Migration](Migration-Operator-to-Helm-Post-Migration) | **Troubleshooting**
+**Navigation**: [Overview](SpiceDB-Migration-Operator-to-Helm-Index) | [Prerequisites](SpiceDB-Migration-Operator-to-Helm-Prerequisites) | [Migration Steps](SpiceDB-Migration-Operator-to-Helm-Step-by-Step) | [Configuration](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion) | [Post-Migration](SpiceDB-Migration-Operator-to-Helm-Post-Migration) | **Troubleshooting**
 
 This guide covers migration-specific issues and their solutions.
 
@@ -349,10 +349,10 @@ kubectl get events -w | grep spicedb
 
 If these solutions don't resolve your issue:
 
-1. **Review Migration Steps**: [Step-by-Step Guide](Migration-Operator-to-Helm-Step-by-Step)
-2. **Check Configuration**: [Configuration Conversion](Migration-Operator-to-Helm-Configuration-Conversion)
+1. **Review Migration Steps**: [Step-by-Step Guide](SpiceDB-Migration-Operator-to-Helm-Step-by-Step)
+2. **Check Configuration**: [Configuration Conversion](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion)
 3. **Get Support**:
    - GitHub Issues: <https://github.com/salekseev/helm-charts/issues>
    - SpiceDB Discord: <https://authzed.com/discord>
 
-**Navigation**: [Overview](Migration-Operator-to-Helm-Index) | [Prerequisites](Migration-Operator-to-Helm-Prerequisites) | [Migration Steps](Migration-Operator-to-Helm-Step-by-Step) | [Configuration](Migration-Operator-to-Helm-Configuration-Conversion) | [Post-Migration](Migration-Operator-to-Helm-Post-Migration) | **Troubleshooting**
+**Navigation**: [Overview](SpiceDB-Migration-Operator-to-Helm-Index) | [Prerequisites](SpiceDB-Migration-Operator-to-Helm-Prerequisites) | [Migration Steps](SpiceDB-Migration-Operator-to-Helm-Step-by-Step) | [Configuration](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion) | [Post-Migration](SpiceDB-Migration-Operator-to-Helm-Post-Migration) | **Troubleshooting**

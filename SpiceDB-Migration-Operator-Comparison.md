@@ -646,8 +646,8 @@ Or:
 
 Both migration paths are supported:
 
-- **Helm → Operator**: See [MIGRATION_HELM_TO_OPERATOR.md](Migration-Helm-to-Operator-Index)
-- **Operator → Helm**: See [MIGRATION_OPERATOR_TO_HELM.md](Migration-Operator-to-Helm-Index)
+- **Helm → Operator**: See [MIGRATION_HELM_TO_OPERATOR.md](SpiceDB-Migration-Helm-to-Operator-Index)
+- **Operator → Helm**: See [MIGRATION_OPERATOR_TO_HELM.md](SpiceDB-Migration-Operator-to-Helm-Index)
 
 ## Common Misconceptions
 

@@ -2,7 +2,7 @@
 
 This guide provides step-by-step instructions for deploying SpiceDB with CockroachDB in production.
 
-**Navigation:** [← PostgreSQL Deployment](Guides-Production-PostgreSQL-Deployment) | [Index](Guides-Production-Index) | [Next: High Availability →](Guides-Production-High-Availability)
+**Navigation:** [← PostgreSQL Deployment](SpiceDB-Guides-Production-PostgreSQL-Deployment) | [Index](SpiceDB-Guides-Production-Index) | [Next: High Availability →](SpiceDB-Guides-Production-High-Availability)
 
 ## Table of Contents
 
@@ -21,8 +21,8 @@ This guide provides step-by-step instructions for deploying SpiceDB with Cockroa
 
 Before deploying SpiceDB with CockroachDB, ensure you have:
 
-- Completed [Infrastructure Setup](Guides-Production-Infrastructure) for CockroachDB provisioning
-- Configured [TLS Certificates](Guides-Production-TLS-Certificates) (required for CockroachDB production)
+- Completed [Infrastructure Setup](SpiceDB-Guides-Production-Infrastructure) for CockroachDB provisioning
+- Configured [TLS Certificates](SpiceDB-Guides-Production-TLS-Certificates) (required for CockroachDB production)
 - CockroachDB 22.1+ cluster running and accessible from Kubernetes cluster
 - CockroachDB client certificates for SpiceDB user
 
@@ -158,7 +158,7 @@ kubectl get secret spicedb-datastore-tls -n spicedb \
 
 ## Step 4: Configure SpiceDB TLS Certificates
 
-Generate TLS certificates for SpiceDB endpoints (gRPC, HTTP, dispatch) as described in the [TLS Certificates](Guides-Production-TLS-Certificates) guide.
+Generate TLS certificates for SpiceDB endpoints (gRPC, HTTP, dispatch) as described in the [TLS Certificates](SpiceDB-Guides-Production-TLS-Certificates) guide.
 
 **Verify all TLS secrets exist**:
 
@@ -547,10 +547,10 @@ kubectl logs -n spicedb -l app.kubernetes.io/component=migration
 
 After successful CockroachDB deployment:
 
-1. **Configure High Availability**: Review and optimize [High Availability](Guides-Production-High-Availability) settings
+1. **Configure High Availability**: Review and optimize [High Availability](SpiceDB-Guides-Production-High-Availability) settings
 2. **Set Up Monitoring**: Configure Prometheus and Grafana for CockroachDB and SpiceDB metrics
 3. **Configure Backups**: Set up automated CockroachDB backups to cloud storage
 4. **Load Testing**: Perform load testing to validate distributed performance
 5. **Security Review**: Review TLS configuration and certificate rotation policies
 
-**Navigation:** [← PostgreSQL Deployment](Guides-Production-PostgreSQL-Deployment) | [Index](Guides-Production-Index) | [Next: High Availability →](Guides-Production-High-Availability)
+**Navigation:** [← PostgreSQL Deployment](SpiceDB-Guides-Production-PostgreSQL-Deployment) | [Index](SpiceDB-Guides-Production-Index) | [Next: High Availability →](SpiceDB-Guides-Production-High-Availability)

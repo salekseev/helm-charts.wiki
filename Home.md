@@ -1,207 +1,263 @@
-# Welcome to the SpiceDB Helm Chart Wiki
+# Welcome to the Helm Charts Wiki
 
 [![Helm Chart CI](https://github.com/salekseev/helm-charts/actions/workflows/ci-unit.yaml/badge.svg)](https://github.com/salekseev/helm-charts/actions/workflows/ci-unit.yaml)
 
-Welcome to the official documentation for the SpiceDB Helm chart! This production-ready Helm chart enables you to deploy [SpiceDB](https://authzed.com/spicedb) - an open source, Google Zanzibar-inspired permissions database for fine-grained authorization at scale.
+Welcome to the official documentation for production-ready Helm charts maintained in this repository. This wiki provides comprehensive guides, configuration references, and best practices for deploying and operating applications in Kubernetes.
 
-## Why SpiceDB Helm Chart?
+## Available Charts
 
-This chart provides **operator parity** with feature-complete capabilities validated against the official SpiceDB Kubernetes operator, while offering the simplicity and flexibility of Helm-based deployments.
+### SpiceDB
 
-### Key Features
+Production-ready Helm chart for [SpiceDB](https://authzed.com/spicedb) - an open source, Google Zanzibar-inspired permissions database for fine-grained authorization at scale.
 
-- **Operator Parity**: Feature-complete with the SpiceDB Kubernetes operator (validated against source)
-- **HA by Default**: 2 replicas with dispatch enabled (basic HA, matches operator)
-- **Configuration Presets**: 3 production-ready presets for common deployment scenarios
-- **Migration Tracking**: Automatic migration state tracking with validation hooks
-- **Cloud Integration**: AWS EKS Pod Identity, GCP Workload Identity, Azure Workload Identity support
-- **High Availability**: Auto-scaling, pod anti-affinity, topology spread constraints
-- **Security**: Comprehensive TLS/mTLS, NetworkPolicy, RBAC, Pod Security Standards
-- **Observability**: Prometheus metrics, health probes, status monitoring script
+**Features**:
+- Operator parity with SpiceDB Kubernetes operator
+- High availability with auto-scaling
+- Comprehensive security (TLS/mTLS, NetworkPolicy, RBAC)
+- Cloud provider integrations (AWS, GCP, Azure)
+- Production-ready configuration presets
 
-## Quick Links
+**Documentation**: [[SpiceDB-Home|SpiceDB Chart Documentation]]
 
-### For New Users
-
-- **[[Quick Start]]** - Get SpiceDB running in minutes
-- **[[Configuration (Presets)]]** - Choose the right preset for your deployment
-- **[Values Reference](https://github.com/salekseev/helm-charts/blob/master/charts/spicedb/values.yaml)** - Complete configuration options
-
-### For Production Deployments
-
-- **[[Production Guide]]** - Best practices for production deployments
-- **[[Security Guide]]** - Security hardening and compliance
-- **[[Troubleshooting Guide]]** - Common issues and solutions
-
-### For Migration
-
-- **[[Operator Comparison]]** - Feature comparison with Kubernetes operator
-- **[[Operator to Helm Migration]]** - Migrate from operator to Helm
-- **[[Helm to Operator Migration]]** - Migrate from Helm to operator
-
-### For Operations
-
-- **[[Status Script]]** - Monitor deployment health
-- **[[Upgrading]]** - Version upgrade procedures
-
-## Quick Start
-
-Choose your deployment scenario:
-
-### Development (Memory Datastore)
-
+**Quick Start**:
 ```bash
+# Development with memory datastore
 helm install spicedb oci://ghcr.io/salekseev/helm-charts/spicedb \
   -f values-presets/development.yaml
-```
 
-### Production with PostgreSQL
-
-```bash
-# Create secret with credentials
-kubectl create secret generic spicedb-config \
-  --from-literal=preshared-key="$(openssl rand -base64 32)" \
-  --from-literal=datastore-uri="postgresql://user:password@postgres:5432/spicedb"
-
-# Install with production preset
+# Production with PostgreSQL
 helm install spicedb oci://ghcr.io/salekseev/helm-charts/spicedb \
-  -f values-presets/production-postgres.yaml \
-  --set config.existingSecret=spicedb-config
+  -f values-presets/production-postgres.yaml
 ```
 
-See the **[[Quick Start]]** guide for detailed setup instructions.
+**Version**: 2.x.x | **Chart Version**: 2.x.x | **App Version**: v1.x.x
 
-## Configuration Presets
+**Links**:
+- [Chart Source](https://github.com/salekseev/helm-charts/tree/master/charts/spicedb)
+- [Values Reference](https://github.com/salekseev/helm-charts/blob/master/charts/spicedb/values.yaml)
+- [[SpiceDB-Quick-Start|Quick Start Guide]]
+- [[SpiceDB-Guides-Production-Index|Production Guide]]
 
-This chart includes 3 production-ready presets:
+---
 
-| Preset | Use Case | Replicas | Datastore | Features |
-|--------|----------|----------|-----------|----------|
-| `development.yaml` | Local development | 1 | Memory | Minimal resources |
-| `production-postgres.yaml` | Production PostgreSQL | 2-5 (HPA) | PostgreSQL | TLS, PDB, HPA, anti-affinity, topology spread |
-| `production-cockroachdb.yaml` | Production CockroachDB | 2 | CockroachDB | mTLS dispatch, distributed (matches operator defaults) |
+## Repository Information
 
-Learn more in the **[[Configuration (Presets)]]** guide.
+### Installation Methods
 
-## Documentation Navigation
+All charts in this repository can be installed via OCI registry or traditional Helm repository.
 
-### Getting Started
-
-- **[[Quick Start]]** - Installation and first deployment
-- **[[Configuration (Presets)]]** - Production-ready configurations
-- **[Values Reference](https://github.com/salekseev/helm-charts/blob/master/charts/spicedb/values.yaml)** - Complete configuration options
-
-### Deployment Guides
-
-- **[[Production Guide]]** - Production deployment best practices
-- **[[Security Guide]]** - Security hardening and compliance
-- **[[Troubleshooting Guide]]** - Common issues and solutions
-- **[[Upgrading]]** - Version upgrade procedures
-
-### Migration Guides
-
-- **[[Operator Comparison]]** - Feature comparison with Kubernetes operator
-- **[[Operator to Helm Migration]]** - Step-by-step migration from operator
-- **[[Helm to Operator Migration]]** - Step-by-step migration to operator
-
-### Operations
-
-- **[[Status Script]]** - Monitor deployment health and status
-
-## Minimum Requirements
-
-- Kubernetes 1.19+
-- Helm 3.8+
-- For production: PostgreSQL 11+ or CockroachDB 20.2+
-
-## Installation Methods
-
-### OCI Registry (Recommended)
+#### OCI Registry (Recommended)
 
 ```bash
+# SpiceDB
 helm install spicedb oci://ghcr.io/salekseev/helm-charts/spicedb
+
+# Future charts
+helm install <chart-name> oci://ghcr.io/salekseev/helm-charts/<chart-name>
 ```
 
-### Helm Repository
+#### Helm Repository
 
 ```bash
+# Add repository
 helm repo add salekseev https://salekseev.github.io/helm-charts
 helm repo update
+
+# Install charts
 helm install spicedb salekseev/spicedb
+helm install <chart-name> salekseev/<chart-name>
+```
+
+### Requirements
+
+- **Kubernetes**: 1.19+
+- **Helm**: 3.8+
+- **kubectl**: Compatible with your Kubernetes version
+
+### Chart Development Standards
+
+All charts in this repository follow these standards:
+
+- **Production-Ready**: Tested and validated for production use
+- **Best Practices**: Follow Helm and Kubernetes best practices
+- **Security**: Implement security hardening by default
+- **Documentation**: Comprehensive guides and examples
+- **CI/CD**: Automated testing and validation
+- **Versioning**: Semantic versioning with changelog
+- **Configuration**: Sensible defaults with extensive customization
+
+## Documentation Structure
+
+Each chart has its own documentation namespace:
+
+```
+Home.md                           # This page - repository landing
+├── {ChartName}-Home.md           # Chart-specific landing page
+├── {ChartName}-Quick-Start.md    # Getting started guide
+├── {ChartName}-Configuration.md  # Configuration reference
+├── {ChartName}-Guides-*.md       # Deployment guides
+├── {ChartName}-Migration-*.md    # Migration guides
+└── {ChartName}-Operations-*.md   # Operations guides
+```
+
+### Example: SpiceDB Documentation
+
+- [[SpiceDB-Home|SpiceDB Home]] - SpiceDB chart documentation hub
+- [[SpiceDB-Quick-Start|Quick Start]] - Get SpiceDB running in minutes
+- [[SpiceDB-Configuration-Presets|Configuration]] - Production-ready presets
+- [[SpiceDB-Guides-Production-Index|Production Guide]] - Production deployment best practices
+- [[SpiceDB-Guides-Security-Index|Security Guide]] - Security hardening and compliance
+- [[SpiceDB-Guides-Troubleshooting-Index|Troubleshooting]] - Common issues and solutions
+
+## Common Tasks
+
+### List Available Charts
+
+```bash
+# Search in Helm repository
+helm search repo salekseev
+
+# Output:
+# NAME                 CHART VERSION  APP VERSION  DESCRIPTION
+# salekseev/spicedb    2.0.1         v1.37.1      Production-ready SpiceDB Helm chart
+```
+
+### View Chart Information
+
+```bash
+# Show chart details
+helm show chart oci://ghcr.io/salekseev/helm-charts/spicedb
+
+# Show default values
+helm show values oci://ghcr.io/salekseev/helm-charts/spicedb
+
+# Show README
+helm show readme oci://ghcr.io/salekseev/helm-charts/spicedb
+```
+
+### Install a Chart
+
+```bash
+# Basic installation
+helm install <release-name> oci://ghcr.io/salekseev/helm-charts/<chart-name>
+
+# With custom values
+helm install <release-name> oci://ghcr.io/salekseev/helm-charts/<chart-name> \
+  -f custom-values.yaml
+
+# With preset configuration
+helm install <release-name> oci://ghcr.io/salekseev/helm-charts/<chart-name> \
+  -f values-presets/production.yaml
+```
+
+### Upgrade a Chart
+
+```bash
+# Update repository
+helm repo update
+
+# Upgrade to latest version
+helm upgrade <release-name> salekseev/<chart-name> \
+  -f custom-values.yaml
+
+# Upgrade with specific version
+helm upgrade <release-name> salekseev/<chart-name> \
+  --version 2.0.0 \
+  -f custom-values.yaml
 ```
 
 ## Support & Community
 
-### Documentation
-
-- **[SpiceDB Official Documentation](https://authzed.com/docs)** - Comprehensive SpiceDB documentation
-- **[This Wiki](https://github.com/salekseev/helm-charts/wiki)** - Helm chart specific documentation
-- **[Chart Repository](https://github.com/salekseev/helm-charts)** - Source code and examples
-
 ### Getting Help
 
 - **[GitHub Issues](https://github.com/salekseev/helm-charts/issues)** - Report bugs or request features
-- **[SpiceDB GitHub](https://github.com/authzed/spicedb)** - SpiceDB core project
-- **[SpiceDB Discord](https://authzed.com/discord)** - Community chat and support
+- **[Discussions](https://github.com/salekseev/helm-charts/discussions)** - Ask questions and share ideas
+- **[This Wiki](https://github.com/salekseev/helm-charts/wiki)** - Comprehensive documentation
+
+### Chart-Specific Support
+
+Each chart may have additional support channels. See the chart-specific home page for details.
 
 ### Contributing
 
-Contributions are welcome! Please see the [repository](https://github.com/salekseev/helm-charts) for contribution guidelines.
+Contributions are welcome! Please see the [repository](https://github.com/salekseev/helm-charts) for:
+- Contribution guidelines
+- Development setup
+- Testing procedures
+- Code of conduct
 
-## Common Tasks
+## Project Goals
 
-### Check Deployment Status
+This repository aims to provide:
 
-```bash
-./scripts/status.sh --namespace spicedb --release spicedb
-```
+1. **Production-Ready Charts**: Thoroughly tested and validated for production use
+2. **Best Practices**: Implementation of Kubernetes and Helm best practices
+3. **Comprehensive Documentation**: Detailed guides and examples
+4. **Security First**: Security hardening and compliance out of the box
+5. **Operational Excellence**: Observability, monitoring, and debugging tools
+6. **Community Driven**: Open source with community contributions
 
-See **[[Status Script]]** for more details.
+## Chart Status
 
-### Upgrade to Latest Version
+| Chart | Status | Version | App Version | Documentation |
+|-------|--------|---------|-------------|---------------|
+| **SpiceDB** | ✅ Stable | 2.0.1 | v1.37.1 | [[SpiceDB-Home\|View Docs]] |
 
-```bash
-helm repo update
-helm upgrade spicedb salekseev/spicedb \
-  -f values-presets/production-postgres.yaml \
-  --set config.existingSecret=spicedb-config
-```
+Legend:
+- ✅ **Stable**: Production-ready, actively maintained
+- 🚧 **Beta**: Feature-complete, testing in progress
+- 🔬 **Alpha**: Early development, experimental
 
-See **[[Upgrading]]** for detailed upgrade procedures.
+## Quick Navigation
 
-### Enable Metrics
+### By Use Case
 
-```bash
-helm upgrade spicedb salekseev/spicedb \
-  --set metrics.enabled=true \
-  --set metrics.serviceMonitor.enabled=true
-```
+**Getting Started**:
+- New to Helm? See [Helm Documentation](https://helm.sh/docs/)
+- New to Kubernetes? See [Kubernetes Documentation](https://kubernetes.io/docs/)
+- Ready to deploy? Choose your chart above
 
-See **[[Production Guide]]** for monitoring setup.
+**Production Deployments**:
+- [[SpiceDB-Guides-Production-Index|SpiceDB Production Guide]]
 
-### Configure High Availability
+**Security & Compliance**:
+- [[SpiceDB-Guides-Security-Index|SpiceDB Security Guide]]
 
-```bash
-helm upgrade spicedb salekseev/spicedb \
-  -f values-presets/production-postgres.yaml \
-  --set autoscaling.enabled=true \
-  --set autoscaling.minReplicas=2 \
-  --set autoscaling.maxReplicas=5
-```
+**Operations**:
+- [[SpiceDB-Operations-Status-Script|SpiceDB Status Monitoring]]
 
-See **[[Production Guide]]** for HA configuration.
+**Troubleshooting**:
+- [[SpiceDB-Guides-Troubleshooting-Index|SpiceDB Troubleshooting]]
 
-## Next Steps
+### By Activity
 
-1. **New to SpiceDB?** Start with the **[[Quick Start]]** guide
-2. **Planning production deployment?** Review the **[[Production Guide]]** and **[[Security Guide]]**
-3. **Migrating from operator?** Check the **[[Operator to Helm Migration]]** guide
-4. **Need help?** Visit the **[[Troubleshooting Guide]]** or open an [issue](https://github.com/salekseev/helm-charts/issues)
+**Installing a Chart**:
+1. Choose your chart from the list above
+2. Review the chart's Quick Start guide
+3. Choose appropriate configuration preset
+4. Follow installation instructions
+
+**Upgrading a Chart**:
+1. Review chart's upgrade guide
+2. Check breaking changes in changelog
+3. Update values if needed
+4. Perform upgrade with backup plan
+
+**Migrating Between Deployment Methods**:
+- [[SpiceDB-Migration-Operator-to-Helm-Index|SpiceDB: Operator to Helm]]
+- [[SpiceDB-Migration-Helm-to-Operator-Index|SpiceDB: Helm to Operator]]
+
+## Repository Links
+
+- **[Source Code](https://github.com/salekseev/helm-charts)** - Chart source and examples
+- **[Releases](https://github.com/salekseev/helm-charts/releases)** - Release notes and downloads
+- **[Actions](https://github.com/salekseev/helm-charts/actions)** - CI/CD status
+- **[Helm Repository](https://salekseev.github.io/helm-charts/)** - Helm chart repository
 
 ## License
 
-Apache 2.0 License. See [LICENSE](https://github.com/salekseev/helm-charts/blob/master/LICENSE) for full details.
+All charts in this repository are licensed under the Apache 2.0 License. See [LICENSE](https://github.com/salekseev/helm-charts/blob/master/LICENSE) for full details.
 
 ---
 
-**Generated with ❤️ for the SpiceDB community**
+**Last Updated**: 2025-11-14 | **Charts**: 1 | **Total Installs**: See [Artifact Hub](https://artifacthub.io/packages/search?org=salekseev)

@@ -2,7 +2,7 @@
 
 This guide covers TLS certificate generation and management for SpiceDB production deployments using cert-manager or manual methods.
 
-**Navigation:** [← Infrastructure](Guides-Production-Infrastructure) | [Index](Guides-Production-Index) | [Next: PostgreSQL Deployment →](Guides-Production-PostgreSQL-Deployment)
+**Navigation:** [← Infrastructure](SpiceDB-Guides-Production-Infrastructure) | [Index](SpiceDB-Guides-Production-Index) | [Next: PostgreSQL Deployment →](SpiceDB-Guides-Production-PostgreSQL-Deployment)
 
 ## Table of Contents
 
@@ -525,8 +525,8 @@ kubectl rollout restart deployment/spicedb -n spicedb
 
 After configuring TLS certificates:
 
-1. **PostgreSQL Path**: Continue to [PostgreSQL Deployment](Guides-Production-PostgreSQL-Deployment)
-2. **CockroachDB Path**: Continue to [CockroachDB Deployment](Guides-Production-CockroachDB-Deployment)
-3. **High Availability**: Configure [High Availability](Guides-Production-High-Availability) features
+1. **PostgreSQL Path**: Continue to [PostgreSQL Deployment](SpiceDB-Guides-Production-PostgreSQL-Deployment)
+2. **CockroachDB Path**: Continue to [CockroachDB Deployment](SpiceDB-Guides-Production-CockroachDB-Deployment)
+3. **High Availability**: Configure [High Availability](SpiceDB-Guides-Production-High-Availability) features
 
-**Navigation:** [← Infrastructure](Guides-Production-Infrastructure) | [Index](Guides-Production-Index) | [Next: PostgreSQL Deployment →](Guides-Production-PostgreSQL-Deployment)
+**Navigation:** [← Infrastructure](SpiceDB-Guides-Production-Infrastructure) | [Index](SpiceDB-Guides-Production-Index) | [Next: PostgreSQL Deployment →](SpiceDB-Guides-Production-PostgreSQL-Deployment)

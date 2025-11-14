@@ -1,6 +1,6 @@
 # Pod Scheduling Problems
 
-[← Back to Troubleshooting Index](Guides-Troubleshooting-Index)
+[← Back to Troubleshooting Index](SpiceDB-Guides-Troubleshooting-Index)
 
 This guide covers issues with pod placement, scheduling, and high availability in SpiceDB deployments.
 
@@ -227,5 +227,5 @@ kubectl get pdb spicedb -o yaml
 
 ## See Also
 
-- [Performance Issues](Guides-Troubleshooting-Performance-Issues) - For resource exhaustion problems
-- [Connection Issues](Guides-Troubleshooting-Connection-Issues) - For service availability issues
+- [Performance Issues](SpiceDB-Guides-Troubleshooting-Performance-Issues) - For resource exhaustion problems
+- [Connection Issues](SpiceDB-Guides-Troubleshooting-Connection-Issues) - For service availability issues

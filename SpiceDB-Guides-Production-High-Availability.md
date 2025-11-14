@@ -2,7 +2,7 @@
 
 This guide covers high availability features and configuration for production SpiceDB deployments.
 
-**Navigation:** [← CockroachDB Deployment](Guides-Production-CockroachDB-Deployment) | [Index](Guides-Production-Index)
+**Navigation:** [← CockroachDB Deployment](SpiceDB-Guides-Production-CockroachDB-Deployment) | [Index](SpiceDB-Guides-Production-Index)
 
 ## Table of Contents
 
@@ -165,7 +165,7 @@ tls:
 - CA certificate must be included in secret
 - All pods must share the same CA
 
-See [TLS Certificates](Guides-Production-TLS-Certificates) for creating dispatch certificates.
+See [TLS Certificates](SpiceDB-Guides-Production-TLS-Certificates) for creating dispatch certificates.
 
 ### Verify Dispatch Cluster
 
@@ -657,4 +657,4 @@ After configuring high availability:
 - [UPGRADE_GUIDE.md](Guides-Upgrade-Guide) - Upgrade procedures
 - [SECURITY.md](Guides-Security) - Security best practices
 
-**Navigation:** [← CockroachDB Deployment](Guides-Production-CockroachDB-Deployment) | [Index](Guides-Production-Index)
+**Navigation:** [← CockroachDB Deployment](SpiceDB-Guides-Production-CockroachDB-Deployment) | [Index](SpiceDB-Guides-Production-Index)

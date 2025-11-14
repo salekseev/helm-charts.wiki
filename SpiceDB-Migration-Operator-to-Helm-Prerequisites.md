@@ -1,6 +1,6 @@
 # Prerequisites and Pre-Migration Checklist
 
-**Navigation**: [Overview](Migration-Operator-to-Helm-Index) | **Prerequisites** | [Migration Steps](Migration-Operator-to-Helm-Step-by-Step) | [Configuration](Migration-Operator-to-Helm-Configuration-Conversion) | [Post-Migration](Migration-Operator-to-Helm-Post-Migration) | [Troubleshooting](Troubleshooting-Index)
+**Navigation**: [Overview](SpiceDB-Migration-Operator-to-Helm-Index) | **Prerequisites** | [Migration Steps](SpiceDB-Migration-Operator-to-Helm-Step-by-Step) | [Configuration](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion) | [Post-Migration](SpiceDB-Migration-Operator-to-Helm-Post-Migration) | [Troubleshooting](Troubleshooting-Index)
 
 This guide covers the prerequisites and pre-migration checklist before starting your migration from SpiceDB Operator to Helm.
 
@@ -132,7 +132,7 @@ echo "TLS Secret: $TLS_SECRET"
 
 Once you've completed the pre-migration checklist:
 
-1. **[Review Configuration Conversion](Migration-Operator-to-Helm-Configuration-Conversion)** - Understand how to convert your SpiceDBCluster spec to Helm values
-2. **[Start Migration](Migration-Operator-to-Helm-Step-by-Step)** - Follow the step-by-step migration procedure
+1. **[Review Configuration Conversion](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion)** - Understand how to convert your SpiceDBCluster spec to Helm values
+2. **[Start Migration](SpiceDB-Migration-Operator-to-Helm-Step-by-Step)** - Follow the step-by-step migration procedure
 
-**Navigation**: [Overview](Migration-Operator-to-Helm-Index) | **Prerequisites** | [Migration Steps](Migration-Operator-to-Helm-Step-by-Step) | [Configuration](Migration-Operator-to-Helm-Configuration-Conversion) | [Post-Migration](Migration-Operator-to-Helm-Post-Migration) | [Troubleshooting](Troubleshooting-Index)
+**Navigation**: [Overview](SpiceDB-Migration-Operator-to-Helm-Index) | **Prerequisites** | [Migration Steps](SpiceDB-Migration-Operator-to-Helm-Step-by-Step) | [Configuration](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion) | [Post-Migration](SpiceDB-Migration-Operator-to-Helm-Post-Migration) | [Troubleshooting](Troubleshooting-Index)

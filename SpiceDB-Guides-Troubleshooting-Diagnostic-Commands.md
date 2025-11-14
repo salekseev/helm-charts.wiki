@@ -1,6 +1,6 @@
 # Diagnostic Commands
 
-[← Back to Troubleshooting Index](Guides-Troubleshooting-Index)
+[← Back to Troubleshooting Index](SpiceDB-Guides-Troubleshooting-Index)
 
 This guide provides useful commands for troubleshooting and debugging SpiceDB deployments.
 
@@ -128,7 +128,7 @@ curl http://localhost:9090/metrics | grep spicedb_dispatch_
 
 ## See Also
 
-- [Migration Failures](Guides-Troubleshooting-Migration-Failures) - For database migration debugging
-- [TLS Errors](Guides-Troubleshooting-TLS-Errors) - For certificate verification commands
-- [Connection Issues](Guides-Troubleshooting-Connection-Issues) - For network troubleshooting
-- [Performance Issues](Guides-Troubleshooting-Performance-Issues) - For resource monitoring
+- [Migration Failures](SpiceDB-Guides-Troubleshooting-Migration-Failures) - For database migration debugging
+- [TLS Errors](SpiceDB-Guides-Troubleshooting-TLS-Errors) - For certificate verification commands
+- [Connection Issues](SpiceDB-Guides-Troubleshooting-Connection-Issues) - For network troubleshooting
+- [Performance Issues](SpiceDB-Guides-Troubleshooting-Performance-Issues) - For resource monitoring

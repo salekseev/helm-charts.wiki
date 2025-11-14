@@ -5,11 +5,11 @@ configuration to SpiceDB Operator configuration.
 
 ## Navigation
 
-- [Overview](Migration-Operator-to-Helm-Index)
-- [Prerequisites](Migration-Operator-to-Helm-Prerequisites)
-- [Step-by-Step Migration](Migration-Operator-to-Helm-Step-by-Step)
+- [Overview](SpiceDB-Migration-Operator-to-Helm-Index)
+- [Prerequisites](SpiceDB-Migration-Operator-to-Helm-Prerequisites)
+- [Step-by-Step Migration](SpiceDB-Migration-Operator-to-Helm-Step-by-Step)
 - **Configuration Conversion** (this page)
-- [Post-Migration Validation](Migration-Operator-to-Helm-Post-Migration)
+- [Post-Migration Validation](SpiceDB-Migration-Operator-to-Helm-Post-Migration)
 - [Troubleshooting](Troubleshooting-Index)
 
 ## Basic Configuration Mapping
@@ -444,4 +444,4 @@ spec:
 ## Next Steps
 
 After converting your configuration, proceed to
-[Step-by-Step Migration](Migration-Operator-to-Helm-Step-by-Step) to execute the migration.
+[Step-by-Step Migration](SpiceDB-Migration-Operator-to-Helm-Step-by-Step) to execute the migration.

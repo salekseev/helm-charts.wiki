@@ -25,7 +25,7 @@ kubectl get endpoints spicedb
 
 ## Common Issues by Category
 
-### [Migration Failures](Guides-Troubleshooting-Migration-Failures)
+### [Migration Failures](SpiceDB-Guides-Troubleshooting-Migration-Failures)
 
 Issues with database schema migrations during installation or upgrades:
 
@@ -35,7 +35,7 @@ Issues with database schema migrations during installation or upgrades:
 - Migration job timeouts
 - Migration job stuck or cleanup failures
 
-### [TLS Errors](Guides-Troubleshooting-TLS-Errors)
+### [TLS Errors](SpiceDB-Guides-Troubleshooting-TLS-Errors)
 
 Certificate and TLS-related problems:
 
@@ -44,7 +44,7 @@ Certificate and TLS-related problems:
 - CockroachDB SSL errors
 - Certificate expiration and renewal
 
-### [Connection Issues](Guides-Troubleshooting-Connection-Issues)
+### [Connection Issues](SpiceDB-Guides-Troubleshooting-Connection-Issues)
 
 Network connectivity and service discovery problems:
 
@@ -53,7 +53,7 @@ Network connectivity and service discovery problems:
 - Port forwarding issues
 - DNS resolution problems
 
-### [Performance Issues](Guides-Troubleshooting-Performance-Issues)
+### [Performance Issues](SpiceDB-Guides-Troubleshooting-Performance-Issues)
 
 Resource exhaustion and performance problems:
 
@@ -62,7 +62,7 @@ Resource exhaustion and performance problems:
 - Database connection pool exhaustion
 - Slow dispatch performance
 
-### [Pod Scheduling Problems](Guides-Troubleshooting-Pod-Scheduling)
+### [Pod Scheduling Problems](SpiceDB-Guides-Troubleshooting-Pod-Scheduling)
 
 Issues with pod placement and scheduling:
 
@@ -73,7 +73,7 @@ Issues with pod placement and scheduling:
 - HPA not scaling
 - PodDisruptionBudget blocking drains
 
-### [Diagnostic Commands](Guides-Troubleshooting-Diagnostic-Commands)
+### [Diagnostic Commands](SpiceDB-Guides-Troubleshooting-Diagnostic-Commands)
 
 Useful commands for troubleshooting and debugging:
 

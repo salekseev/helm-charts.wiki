@@ -5,11 +5,11 @@ deployment from the Helm chart to the SpiceDB Operator.
 
 ## Navigation
 
-- **[Prerequisites](Migration-Operator-to-Helm-Prerequisites)** - Pre-migration requirements and checklist
-- **[Step-by-Step Migration](Migration-Operator-to-Helm-Step-by-Step)** - Core migration procedure
-- **[Configuration Conversion](Migration-Operator-to-Helm-Configuration-Conversion)** - Helm values to
+- **[Prerequisites](SpiceDB-Migration-Operator-to-Helm-Prerequisites)** - Pre-migration requirements and checklist
+- **[Step-by-Step Migration](SpiceDB-Migration-Operator-to-Helm-Step-by-Step)** - Core migration procedure
+- **[Configuration Conversion](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion)** - Helm values to
   Operator spec mapping
-- **[Post-Migration Validation](Migration-Operator-to-Helm-Post-Migration)** - Verification and testing
+- **[Post-Migration Validation](SpiceDB-Migration-Operator-to-Helm-Post-Migration)** - Verification and testing
 - **[Troubleshooting](Troubleshooting-Index)** - Common issues and solutions
 
 ## Why Migrate?
@@ -29,7 +29,7 @@ Consider migrating from Helm to the Operator if you want:
 - GitOps with Helm-specific tooling
 - Fine-grained control over resources
 
-See [OPERATOR_COMPARISON.md](Migration-Operator-Comparison) for a detailed comparison.
+See [OPERATOR_COMPARISON.md](SpiceDB-Migration-Operator-Comparison) for a detailed comparison.
 
 ## Migration Overview
 
@@ -72,12 +72,12 @@ up)
 
 Before you begin, ensure:
 
-- [ ] Read [Prerequisites](Migration-Operator-to-Helm-Prerequisites) and have all requirements met
+- [ ] Read [Prerequisites](SpiceDB-Migration-Operator-to-Helm-Prerequisites) and have all requirements met
 - [ ] Tested migration in staging environment
 - [ ] Created database backup
 - [ ] Documented current Helm configuration
 - [ ] Planned maintenance window (5-10 minutes downtime)
-- [ ] Reviewed [Configuration Conversion](Migration-Operator-to-Helm-Configuration-Conversion) for
+- [ ] Reviewed [Configuration Conversion](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion) for
   your specific setup
 
 ## Important Notes
@@ -89,7 +89,7 @@ staging first.
 Operator deployments use the same PostgreSQL/CockroachDB database.
 
 **Reversibility**: The migration is reversible. See
-[MIGRATION_OPERATOR_TO_HELM.md](Migration-Operator-to-Helm-Index) for rollback
+[MIGRATION_OPERATOR_TO_HELM.md](SpiceDB-Migration-Operator-to-Helm-Index) for rollback
 procedures.
 
 ## Support
@@ -102,12 +102,12 @@ procedures.
 ## Additional Resources
 
 - [SpiceDB Operator Documentation](https://github.com/authzed/spicedb-operator/tree/main/docs)
-- [OPERATOR_COMPARISON.md](Migration-Operator-Comparison) - Feature comparison
-- [MIGRATION_OPERATOR_TO_HELM.md](Migration-Operator-to-Helm-Index) - Reverse
+- [OPERATOR_COMPARISON.md](SpiceDB-Migration-Operator-Comparison) - Feature comparison
+- [MIGRATION_OPERATOR_TO_HELM.md](SpiceDB-Migration-Operator-to-Helm-Index) - Reverse
   migration
 - [Helm Chart Documentation](Home)
 - [SpiceDB Documentation](https://authzed.com/docs)
 
 ## Next Steps
 
-Start with [Prerequisites](Migration-Operator-to-Helm-Prerequisites) to prepare for migration.
+Start with [Prerequisites](SpiceDB-Migration-Operator-to-Helm-Prerequisites) to prepare for migration.

@@ -2,7 +2,7 @@
 
 This guide covers infrastructure preparation for SpiceDB production deployments, including database provisioning, network configuration, and storage setup.
 
-**Navigation:** [Index](Guides-Production-Index) | [Next: TLS Certificates →](Guides-Production-TLS-Certificates)
+**Navigation:** [Index](SpiceDB-Guides-Production-Index) | [Next: TLS Certificates →](SpiceDB-Guides-Production-TLS-Certificates)
 
 ## Table of Contents
 
@@ -189,7 +189,7 @@ GRANT ALL ON DATABASE spicedb TO spicedb;
 
 #### 3. Generate Client Certificates
 
-CockroachDB requires TLS for production deployments. See the [TLS Certificates](Guides-Production-TLS-Certificates) guide for detailed certificate generation instructions.
+CockroachDB requires TLS for production deployments. See the [TLS Certificates](SpiceDB-Guides-Production-TLS-Certificates) guide for detailed certificate generation instructions.
 
 ## Network Requirements
 
@@ -427,8 +427,8 @@ volumes:
 
 After completing infrastructure setup:
 
-1. **Configure TLS Certificates**: Proceed to [TLS Certificates](Guides-Production-TLS-Certificates) to secure your deployment
-2. **Choose Database Path**: Follow either [PostgreSQL Deployment](Guides-Production-PostgreSQL-Deployment) or [CockroachDB Deployment](Guides-Production-CockroachDB-Deployment)
-3. **Enable High Availability**: Configure [High Availability](Guides-Production-High-Availability) features
+1. **Configure TLS Certificates**: Proceed to [TLS Certificates](SpiceDB-Guides-Production-TLS-Certificates) to secure your deployment
+2. **Choose Database Path**: Follow either [PostgreSQL Deployment](SpiceDB-Guides-Production-PostgreSQL-Deployment) or [CockroachDB Deployment](SpiceDB-Guides-Production-CockroachDB-Deployment)
+3. **Enable High Availability**: Configure [High Availability](SpiceDB-Guides-Production-High-Availability) features
 
-**Navigation:** [Index](Guides-Production-Index) | [Next: TLS Certificates →](Guides-Production-TLS-Certificates)
+**Navigation:** [Index](SpiceDB-Guides-Production-Index) | [Next: TLS Certificates →](SpiceDB-Guides-Production-TLS-Certificates)

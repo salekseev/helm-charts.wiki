@@ -1,6 +1,6 @@
 # Migration Failures
 
-[← Back to Troubleshooting Index](Guides-Troubleshooting-Index)
+[← Back to Troubleshooting Index](SpiceDB-Guides-Troubleshooting-Index)
 
 This guide covers issues related to database schema migrations during SpiceDB installation and upgrades.
 
@@ -305,5 +305,5 @@ kubectl logs -l app.kubernetes.io/component=migration-cleanup
 
 ## See Also
 
-- [Connection Issues](Guides-Troubleshooting-Connection-Issues) - For database connectivity problems
-- [Diagnostic Commands](Guides-Troubleshooting-Diagnostic-Commands) - For additional debugging tools
+- [Connection Issues](SpiceDB-Guides-Troubleshooting-Connection-Issues) - For database connectivity problems
+- [Diagnostic Commands](SpiceDB-Guides-Troubleshooting-Diagnostic-Commands) - For additional debugging tools

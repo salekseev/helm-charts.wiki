@@ -1,6 +1,6 @@
 # TLS Errors
 
-[← Back to Troubleshooting Index](Guides-Troubleshooting-Index)
+[← Back to Troubleshooting Index](SpiceDB-Guides-Troubleshooting-Index)
 
 This guide covers certificate and TLS-related problems in SpiceDB deployments.
 
@@ -214,5 +214,5 @@ kubectl run -it --rm debug --image=cockroachdb/cockroach:latest --restart=Never 
 
 ## See Also
 
-- [Connection Issues](Guides-Troubleshooting-Connection-Issues) - For network connectivity problems
-- [Migration Failures](Guides-Troubleshooting-Migration-Failures) - For database connection issues during migrations
+- [Connection Issues](SpiceDB-Guides-Troubleshooting-Connection-Issues) - For network connectivity problems
+- [Migration Failures](SpiceDB-Guides-Troubleshooting-Migration-Failures) - For database connection issues during migrations
