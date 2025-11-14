@@ -201,7 +201,7 @@ This repository aims to provide:
 
 | Chart | Status | Version | App Version | Documentation |
 |-------|--------|---------|-------------|---------------|
-| **SpiceDB** | ✅ Stable | 2.0.1 | v1.37.1 | [[SpiceDB-Home\|View Docs]] |
+| **SpiceDB** | ✅ Stable | 2.0.1 | v1.37.1 | [[SpiceDB-Home|View Docs]] |
 
 Legend:
 - ✅ **Stable**: Production-ready, actively maintained
