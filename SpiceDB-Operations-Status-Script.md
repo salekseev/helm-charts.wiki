@@ -41,8 +41,8 @@ Converts Helm `values.yaml` configuration to SpiceDB Operator `SpiceDBCluster` C
 
 **See Also:**
 
-- [[Migration-Helm-To-Operator]] - Full migration guide
-- [[Operator-Comparison]] - Feature comparison
+- [Migration-Helm-To-Operator](Migration-Helm-To-Operator) - Full migration guide
+- [Operator-Comparison](Operator-Comparison) - Feature comparison
 
 ---
 
@@ -87,8 +87,8 @@ Converts SpiceDB Operator `SpiceDBCluster` CRD to Helm `values.yaml` format.
 
 **See Also:**
 
-- [[Migration-Operator-To-Helm]] - Full migration guide
-- [[Operator-Comparison]] - Feature comparison
+- [Migration-Operator-To-Helm](Migration-Operator-To-Helm) - Full migration guide
+- [Operator-Comparison](Operator-Comparison) - Feature comparison
 
 ---
 
@@ -224,8 +224,8 @@ Found a bug or want to add a feature? Please [open an issue](https://github.com/
 
 ## Related Documentation
 
-- [[Operator-Comparison]] - Detailed feature comparison
-- [[Migration-Helm-To-Operator]] - Helm → Operator migration guide
-- [[Migration-Operator-To-Helm]] - Operator → Helm migration guide
-- [[Home]] - Main chart documentation
-- [[Preset-Guide]] - Configuration preset guide
+- [Operator-Comparison](Operator-Comparison) - Detailed feature comparison
+- [Migration-Helm-To-Operator](Migration-Helm-To-Operator) - Helm → Operator migration guide
+- [Migration-Operator-To-Helm](Migration-Operator-To-Helm) - Operator → Helm migration guide
+- [Home](Home) - Main chart documentation
+- [Preset-Guide](Preset-Guide) - Configuration preset guide

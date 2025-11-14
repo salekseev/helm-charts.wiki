@@ -4,7 +4,7 @@
 
 Welcome to the official documentation for the SpiceDB Helm chart! This production-ready Helm chart enables you to deploy [SpiceDB](https://authzed.com/spicedb) - an open source, Google Zanzibar-inspired permissions database for fine-grained authorization at scale.
 
-> **Navigation**: [[Home|← Back to Repository Home]]
+> **Navigation**: [← Back to Repository Home](Home)
 
 ## Why SpiceDB Helm Chart?
 
@@ -25,26 +25,26 @@ This chart provides **operator parity** with feature-complete capabilities valid
 
 ### For New Users
 
-- **[[SpiceDB-Quick-Start|Quick Start]]** - Get SpiceDB running in minutes
-- **[[SpiceDB-Configuration-Presets|Configuration (Presets)]]** - Choose the right preset for your deployment
+- **[Quick Start](SpiceDB-Quick-Start)** - Get SpiceDB running in minutes
+- **[Configuration (Presets)](SpiceDB-Configuration-Presets)** - Choose the right preset for your deployment
 - **[Values Reference](https://github.com/salekseev/helm-charts/blob/master/charts/spicedb/values.yaml)** - Complete configuration options
 
 ### For Production Deployments
 
-- **[[SpiceDB-Guides-Production-Index|Production Guide]]** - Best practices for production deployments
-- **[[SpiceDB-Guides-Security-Index|Security Guide]]** - Security hardening and compliance
-- **[[SpiceDB-Guides-Troubleshooting-Index|Troubleshooting Guide]]** - Common issues and solutions
+- **[Production Guide](SpiceDB-Guides-Production-Index)** - Best practices for production deployments
+- **[Security Guide](SpiceDB-Guides-Security-Index)** - Security hardening and compliance
+- **[Troubleshooting Guide](SpiceDB-Guides-Troubleshooting-Index)** - Common issues and solutions
 
 ### For Migration
 
-- **[[SpiceDB-Migration-Operator-Comparison|Operator Comparison]]** - Feature comparison with Kubernetes operator
-- **[[SpiceDB-Migration-Operator-to-Helm-Index|Operator to Helm Migration]]** - Migrate from operator to Helm
-- **[[SpiceDB-Migration-Helm-to-Operator-Index|Helm to Operator Migration]]** - Migrate from Helm to operator
+- **[Operator Comparison](SpiceDB-Migration-Operator-Comparison)** - Feature comparison with Kubernetes operator
+- **[Operator to Helm Migration](SpiceDB-Migration-Operator-to-Helm-Index)** - Migrate from operator to Helm
+- **[Helm to Operator Migration](SpiceDB-Migration-Helm-to-Operator-Index)** - Migrate from Helm to operator
 
 ### For Operations
 
-- **[[SpiceDB-Operations-Status-Script|Status Script]]** - Monitor deployment health
-- **[[SpiceDB-Guides-Upgrading|Upgrading]]** - Version upgrade procedures
+- **[Status Script](SpiceDB-Operations-Status-Script)** - Monitor deployment health
+- **[Upgrading](SpiceDB-Guides-Upgrading)** - Version upgrade procedures
 
 ## Quick Start
 
@@ -71,7 +71,7 @@ helm install spicedb oci://ghcr.io/salekseev/helm-charts/spicedb \
   --set config.existingSecret=spicedb-config
 ```
 
-See the **[[SpiceDB-Quick-Start|Quick Start]]** guide for detailed setup instructions.
+See the **[Quick Start](SpiceDB-Quick-Start)** guide for detailed setup instructions.
 
 ## Configuration Presets
 
@@ -83,58 +83,58 @@ This chart includes 3 production-ready presets:
 | `production-postgres.yaml` | Production PostgreSQL | 2-5 (HPA) | PostgreSQL | TLS, PDB, HPA, anti-affinity, topology spread |
 | `production-cockroachdb.yaml` | Production CockroachDB | 2 | CockroachDB | mTLS dispatch, distributed (matches operator defaults) |
 
-Learn more in the **[[SpiceDB-Configuration-Presets|Configuration (Presets)]]** guide.
+Learn more in the **[Configuration (Presets)](SpiceDB-Configuration-Presets)** guide.
 
 ## Documentation Navigation
 
 ### Getting Started
 
-- **[[SpiceDB-Quick-Start|Quick Start]]** - Installation and first deployment
-- **[[SpiceDB-Configuration-Presets|Configuration (Presets)]]** - Production-ready configurations
+- **[Quick Start](SpiceDB-Quick-Start)** - Installation and first deployment
+- **[Configuration (Presets)](SpiceDB-Configuration-Presets)** - Production-ready configurations
 - **[Values Reference](https://github.com/salekseev/helm-charts/blob/master/charts/spicedb/values.yaml)** - Complete configuration options
 
 ### Deployment Guides
 
-- **[[SpiceDB-Guides-Production-Index|Production Guide]]** - Production deployment best practices
-  - [[SpiceDB-Guides-Production-Infrastructure|Infrastructure Requirements]]
-  - [[SpiceDB-Guides-Production-High-Availability|High Availability Configuration]]
-  - [[SpiceDB-Guides-Production-PostgreSQL-Deployment|PostgreSQL Deployment]]
-  - [[SpiceDB-Guides-Production-CockroachDB-Deployment|CockroachDB Deployment]]
-  - [[SpiceDB-Guides-Production-TLS-Certificates|TLS Certificates]]
-- **[[SpiceDB-Guides-Security-Index|Security Guide]]** - Security hardening and compliance
-  - [[SpiceDB-Guides-Security-Authentication|Authentication]]
-  - [[SpiceDB-Guides-Security-TLS-Configuration|TLS Configuration]]
-  - [[SpiceDB-Guides-Security-Network-Security|Network Security]]
-  - [[SpiceDB-Guides-Security-Pod-Security|Pod Security]]
-  - [[SpiceDB-Guides-Security-Compliance|Compliance]]
-- **[[SpiceDB-Guides-Troubleshooting-Index|Troubleshooting Guide]]** - Common issues and solutions
-  - [[SpiceDB-Guides-Troubleshooting-Connection-Issues|Connection Issues]]
-  - [[SpiceDB-Guides-Troubleshooting-TLS-Errors|TLS Errors]]
-  - [[SpiceDB-Guides-Troubleshooting-Performance-Issues|Performance Issues]]
-  - [[SpiceDB-Guides-Troubleshooting-Pod-Scheduling|Pod Scheduling]]
-  - [[SpiceDB-Guides-Troubleshooting-Migration-Failures|Migration Failures]]
-  - [[SpiceDB-Guides-Troubleshooting-Diagnostic-Commands|Diagnostic Commands]]
-- **[[SpiceDB-Guides-Upgrading|Upgrading]]** - Version upgrade procedures
+- **[Production Guide](SpiceDB-Guides-Production-Index)** - Production deployment best practices
+  - [Infrastructure Requirements](SpiceDB-Guides-Production-Infrastructure)
+  - [High Availability Configuration](SpiceDB-Guides-Production-High-Availability)
+  - [PostgreSQL Deployment](SpiceDB-Guides-Production-PostgreSQL-Deployment)
+  - [CockroachDB Deployment](SpiceDB-Guides-Production-CockroachDB-Deployment)
+  - [TLS Certificates](SpiceDB-Guides-Production-TLS-Certificates)
+- **[Security Guide](SpiceDB-Guides-Security-Index)** - Security hardening and compliance
+  - [Authentication](SpiceDB-Guides-Security-Authentication)
+  - [TLS Configuration](SpiceDB-Guides-Security-TLS-Configuration)
+  - [Network Security](SpiceDB-Guides-Security-Network-Security)
+  - [Pod Security](SpiceDB-Guides-Security-Pod-Security)
+  - [Compliance](SpiceDB-Guides-Security-Compliance)
+- **[Troubleshooting Guide](SpiceDB-Guides-Troubleshooting-Index)** - Common issues and solutions
+  - [Connection Issues](SpiceDB-Guides-Troubleshooting-Connection-Issues)
+  - [TLS Errors](SpiceDB-Guides-Troubleshooting-TLS-Errors)
+  - [Performance Issues](SpiceDB-Guides-Troubleshooting-Performance-Issues)
+  - [Pod Scheduling](SpiceDB-Guides-Troubleshooting-Pod-Scheduling)
+  - [Migration Failures](SpiceDB-Guides-Troubleshooting-Migration-Failures)
+  - [Diagnostic Commands](SpiceDB-Guides-Troubleshooting-Diagnostic-Commands)
+- **[Upgrading](SpiceDB-Guides-Upgrading)** - Version upgrade procedures
 
 ### Migration Guides
 
-- **[[SpiceDB-Migration-Operator-Comparison|Operator Comparison]]** - Feature comparison with Kubernetes operator
-- **[[SpiceDB-Migration-Operator-to-Helm-Index|Operator to Helm Migration]]** - Step-by-step migration from operator
-  - [[SpiceDB-Migration-Operator-to-Helm-Prerequisites|Prerequisites]]
-  - [[SpiceDB-Migration-Operator-to-Helm-Step-by-Step|Step-by-Step Guide]]
-  - [[SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion|Configuration Conversion]]
-  - [[SpiceDB-Migration-Operator-to-Helm-Post-Migration|Post-Migration]]
-  - [[SpiceDB-Migration-Operator-to-Helm-Troubleshooting|Troubleshooting]]
-- **[[SpiceDB-Migration-Helm-to-Operator-Index|Helm to Operator Migration]]** - Step-by-step migration to operator
-  - [[SpiceDB-Migration-Helm-to-Operator-Prerequisites|Prerequisites]]
-  - [[SpiceDB-Migration-Helm-to-Operator-Step-by-Step|Step-by-Step Guide]]
-  - [[SpiceDB-Migration-Helm-to-Operator-Configuration-Conversion|Configuration Conversion]]
-  - [[SpiceDB-Migration-Helm-to-Operator-Post-Migration|Post-Migration]]
-  - [[SpiceDB-Migration-Helm-to-Operator-Troubleshooting|Troubleshooting]]
+- **[Operator Comparison](SpiceDB-Migration-Operator-Comparison)** - Feature comparison with Kubernetes operator
+- **[Operator to Helm Migration](SpiceDB-Migration-Operator-to-Helm-Index)** - Step-by-step migration from operator
+  - [Prerequisites](SpiceDB-Migration-Operator-to-Helm-Prerequisites)
+  - [Step-by-Step Guide](SpiceDB-Migration-Operator-to-Helm-Step-by-Step)
+  - [Configuration Conversion](SpiceDB-Migration-Operator-to-Helm-Configuration-Conversion)
+  - [Post-Migration](SpiceDB-Migration-Operator-to-Helm-Post-Migration)
+  - [Troubleshooting](SpiceDB-Migration-Operator-to-Helm-Troubleshooting)
+- **[Helm to Operator Migration](SpiceDB-Migration-Helm-to-Operator-Index)** - Step-by-step migration to operator
+  - [Prerequisites](SpiceDB-Migration-Helm-to-Operator-Prerequisites)
+  - [Step-by-Step Guide](SpiceDB-Migration-Helm-to-Operator-Step-by-Step)
+  - [Configuration Conversion](SpiceDB-Migration-Helm-to-Operator-Configuration-Conversion)
+  - [Post-Migration](SpiceDB-Migration-Helm-to-Operator-Post-Migration)
+  - [Troubleshooting](SpiceDB-Migration-Helm-to-Operator-Troubleshooting)
 
 ### Operations
 
-- **[[SpiceDB-Operations-Status-Script|Status Script]]** - Monitor deployment health and status
+- **[Status Script](SpiceDB-Operations-Status-Script)** - Monitor deployment health and status
 
 ## Minimum Requirements
 
@@ -184,7 +184,7 @@ Contributions are welcome! Please see the [repository](https://github.com/saleks
 ./scripts/status.sh --namespace spicedb --release spicedb
 ```
 
-See **[[SpiceDB-Operations-Status-Script|Status Script]]** for more details.
+See **[Status Script](SpiceDB-Operations-Status-Script)** for more details.
 
 ### Upgrade to Latest Version
 
@@ -195,7 +195,7 @@ helm upgrade spicedb salekseev/spicedb \
   --set config.existingSecret=spicedb-config
 ```
 
-See **[[SpiceDB-Guides-Upgrading|Upgrading]]** for detailed upgrade procedures.
+See **[Upgrading](SpiceDB-Guides-Upgrading)** for detailed upgrade procedures.
 
 ### Enable Metrics
 
@@ -205,7 +205,7 @@ helm upgrade spicedb salekseev/spicedb \
   --set metrics.serviceMonitor.enabled=true
 ```
 
-See **[[SpiceDB-Guides-Production-Index|Production Guide]]** for monitoring setup.
+See **[Production Guide](SpiceDB-Guides-Production-Index)** for monitoring setup.
 
 ### Configure High Availability
 
@@ -217,14 +217,14 @@ helm upgrade spicedb salekseev/spicedb \
   --set autoscaling.maxReplicas=5
 ```
 
-See **[[SpiceDB-Guides-Production-Index|Production Guide]]** for HA configuration.
+See **[Production Guide](SpiceDB-Guides-Production-Index)** for HA configuration.
 
 ## Next Steps
 
-1. **New to SpiceDB?** Start with the **[[SpiceDB-Quick-Start|Quick Start]]** guide
-2. **Planning production deployment?** Review the **[[SpiceDB-Guides-Production-Index|Production Guide]]** and **[[SpiceDB-Guides-Security-Index|Security Guide]]**
-3. **Migrating from operator?** Check the **[[SpiceDB-Migration-Operator-to-Helm-Index|Operator to Helm Migration]]** guide
-4. **Need help?** Visit the **[[SpiceDB-Guides-Troubleshooting-Index|Troubleshooting Guide]]** or open an [issue](https://github.com/salekseev/helm-charts/issues)
+1. **New to SpiceDB?** Start with the **[Quick Start](SpiceDB-Quick-Start)** guide
+2. **Planning production deployment?** Review the **[Production Guide](SpiceDB-Guides-Production-Index)** and **[Security Guide](SpiceDB-Guides-Security-Index)**
+3. **Migrating from operator?** Check the **[Operator to Helm Migration](SpiceDB-Migration-Operator-to-Helm-Index)** guide
+4. **Need help?** Visit the **[Troubleshooting Guide](SpiceDB-Guides-Troubleshooting-Index)** or open an [issue](https://github.com/salekseev/helm-charts/issues)
 
 ## Chart Information
 

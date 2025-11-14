@@ -34,8 +34,8 @@ The chart `appVersion` specifies the default SpiceDB version. You can override t
 The chart supports operator compatibility mode for migration:
 
 - Use `operatorCompatibility.enabled: true` for seamless operator transition
-- See [[Migration-Operator-To-Helm]]
-- See [[Migration-Helm-To-Operator]]
+- See [Migration-Operator-To-Helm](Migration-Operator-To-Helm)
+- See [Migration-Helm-To-Operator](Migration-Helm-To-Operator)
 
 ### SpiceDB Version Breaking Changes
 
@@ -626,7 +626,7 @@ helm upgrade spicedb charts/spicedb \
 
 ### Migration Troubleshooting
 
-If migrations fail, see [[Troubleshooting#migration-failures]] for detailed troubleshooting steps.
+If migrations fail, see [Troubleshooting#migration-failures](Troubleshooting#migration-failures) for detailed troubleshooting steps.
 
 **Quick diagnostics:**
 
@@ -763,5 +763,5 @@ kubectl logs -n spicedb -l app.kubernetes.io/name=spicedb -f
 - [SpiceDB Releases](https://github.com/authzed/spicedb/releases)
 - [SpiceDB Documentation](https://authzed.com/docs)
 - [Helm Upgrade Documentation](https://helm.sh/docs/helm/helm_upgrade/)
-- [[Troubleshooting]]
-- [[Production-Guide]]
+- [Troubleshooting](Troubleshooting)
+- [Production-Guide](Production-Guide)

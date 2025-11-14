@@ -17,7 +17,7 @@ Production-ready Helm chart for [SpiceDB](https://authzed.com/spicedb) - an open
 - Cloud provider integrations (AWS, GCP, Azure)
 - Production-ready configuration presets
 
-**Documentation**: [[SpiceDB-Home|SpiceDB Chart Documentation]]
+**Documentation**: [SpiceDB Chart Documentation](SpiceDB-Home)
 
 **Quick Start**:
 ```bash
@@ -35,8 +35,8 @@ helm install spicedb oci://ghcr.io/salekseev/helm-charts/spicedb \
 **Links**:
 - [Chart Source](https://github.com/salekseev/helm-charts/tree/master/charts/spicedb)
 - [Values Reference](https://github.com/salekseev/helm-charts/blob/master/charts/spicedb/values.yaml)
-- [[SpiceDB-Quick-Start|Quick Start Guide]]
-- [[SpiceDB-Guides-Production-Index|Production Guide]]
+- [Quick Start Guide](SpiceDB-Quick-Start)
+- [Production Guide](SpiceDB-Guides-Production-Index)
 
 ---
 
@@ -102,12 +102,12 @@ Home.md                           # This page - repository landing
 
 ### Example: SpiceDB Documentation
 
-- [[SpiceDB-Home|SpiceDB Home]] - SpiceDB chart documentation hub
-- [[SpiceDB-Quick-Start|Quick Start]] - Get SpiceDB running in minutes
-- [[SpiceDB-Configuration-Presets|Configuration]] - Production-ready presets
-- [[SpiceDB-Guides-Production-Index|Production Guide]] - Production deployment best practices
-- [[SpiceDB-Guides-Security-Index|Security Guide]] - Security hardening and compliance
-- [[SpiceDB-Guides-Troubleshooting-Index|Troubleshooting]] - Common issues and solutions
+- [SpiceDB Home](SpiceDB-Home) - SpiceDB chart documentation hub
+- [Quick Start](SpiceDB-Quick-Start) - Get SpiceDB running in minutes
+- [Configuration](SpiceDB-Configuration-Presets) - Production-ready presets
+- [Production Guide](SpiceDB-Guides-Production-Index) - Production deployment best practices
+- [Security Guide](SpiceDB-Guides-Security-Index) - Security hardening and compliance
+- [Troubleshooting](SpiceDB-Guides-Troubleshooting-Index) - Common issues and solutions
 
 ## Common Tasks
 
@@ -201,7 +201,7 @@ This repository aims to provide:
 
 | Chart | Status | Version | App Version | Documentation |
 |-------|--------|---------|-------------|---------------|
-| **SpiceDB** | ✅ Stable | 2.0.1 | v1.37.1 | [[SpiceDB-Home|View Docs]] |
+| **SpiceDB** | ✅ Stable | 2.0.1 | v1.37.1 | [View Docs](SpiceDB-Home) |
 
 Legend:
 - ✅ **Stable**: Production-ready, actively maintained
@@ -218,16 +218,16 @@ Legend:
 - Ready to deploy? Choose your chart above
 
 **Production Deployments**:
-- [[SpiceDB-Guides-Production-Index|SpiceDB Production Guide]]
+- [SpiceDB Production Guide](SpiceDB-Guides-Production-Index)
 
 **Security & Compliance**:
-- [[SpiceDB-Guides-Security-Index|SpiceDB Security Guide]]
+- [SpiceDB Security Guide](SpiceDB-Guides-Security-Index)
 
 **Operations**:
-- [[SpiceDB-Operations-Status-Script|SpiceDB Status Monitoring]]
+- [SpiceDB Status Monitoring](SpiceDB-Operations-Status-Script)
 
 **Troubleshooting**:
-- [[SpiceDB-Guides-Troubleshooting-Index|SpiceDB Troubleshooting]]
+- [SpiceDB Troubleshooting](SpiceDB-Guides-Troubleshooting-Index)
 
 ### By Activity
 
@@ -244,8 +244,8 @@ Legend:
 4. Perform upgrade with backup plan
 
 **Migrating Between Deployment Methods**:
-- [[SpiceDB-Migration-Operator-to-Helm-Index|SpiceDB: Operator to Helm]]
-- [[SpiceDB-Migration-Helm-to-Operator-Index|SpiceDB: Helm to Operator]]
+- [SpiceDB: Operator to Helm](SpiceDB-Migration-Operator-to-Helm-Index)
+- [SpiceDB: Helm to Operator](SpiceDB-Migration-Helm-to-Operator-Index)
 
 ## Repository Links
 
